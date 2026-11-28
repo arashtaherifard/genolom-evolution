@@ -10,11 +10,14 @@ chosen by the staged calibration protocol.
 
 from collections import Counter
 from dataclasses import dataclass
+import math
 from typing import Any, Iterable
 
 from ..models.individual import Individual
 from ..tracking.events import EvolutionEvent
 from .eligibility import check_parent_eligibility
+from .domain_pool import ApprovedDomainPool
+from .keyword_mutation import TopicResolver
 
 
 SUPPORTED_OPERATORS = (
@@ -24,6 +27,8 @@ SUPPORTED_OPERATORS = (
     "defusion",
     "composition",
     "decomposition",
+    "noop",
+    "keyword_mutation",
 )
 
 
@@ -90,8 +95,16 @@ def _fitness_weighted_pick(session, candidates: Iterable[Individual]) -> Individ
 class GenomeGenerationPolicy:
     """Execute one complete, content-independent evolutionary generation."""
 
-    def __init__(self, config: dict[str, Any]):
+    def __init__(
+        self,
+        config: dict[str, Any],
+        *,
+        ontology: TopicResolver | None = None,
+        approved_domain_pool: ApprovedDomainPool | None = None,
+    ):
         self.config = config
+        self.ontology = ontology
+        self.approved_domain_pool = approved_domain_pool
 
     def attempt_budget(self, active_population_size: int) -> int:
         pcfg = self.config.get("genome_evolution", {}).get("attempt_budget", {})
@@ -115,6 +128,22 @@ class GenomeGenerationPolicy:
             raise ValueError("GenomeGenerationPolicy requires evolution.genome_only_mode=true")
         cfg = self.config.get("genome_evolution", {})
         weights = {str(k): float(v) for k, v in cfg.get("operator_weights", {}).items()}
+        invalid = set(weights) - set(SUPPORTED_OPERATORS)
+        if invalid:
+            raise ValueError(f"Unsupported genome-evolution operators: {sorted(invalid)}")
+        if not weights or not any(value > 0 for value in weights.values()):
+            raise ValueError("At least one positive operator weight is required")
+        if any(not math.isfinite(value) or value < 0 for value in weights.values()):
+            raise ValueError("Operator weights must be finite and nonnegative")
+        if weights.get("keyword_mutation", 0.0) > 0:
+            if self.approved_domain_pool is None or self.ontology is None:
+                raise ValueError(
+                    "Keyword mutation requires an explicitly loaded, approved domain pool "
+                    "and ontology; no draft/unapproved pool may be used"
+                )
+            max_keywords = int(cfg.get("keyword_mutation", {}).get("max_keywords", 7))
+            if max_keywords < 1:
+                raise ValueError("genome_evolution.keyword_mutation.max_keywords must be >= 1")
         attempts = self.attempt_budget(len(session.active_population))
         composition_parent_count = int(cfg.get("composition_parent_count", 2))
         if composition_parent_count < 2:
@@ -134,7 +163,36 @@ class GenomeGenerationPolicy:
             attempted[operator] += 1
             selected_ids: tuple[str, ...] = ()
             try:
-                if operator == "mutation":
+                if operator == "noop":
+                    # A real scheduling attempt, intentionally without parent
+                    # selection, offspring, or a genetic failure.
+                    session.lineage.record(
+                        EvolutionEvent(
+                            event_type="operator_schedule_attempt",
+                            generation=generation,
+                            parent_ids=(),
+                            payload={
+                                "attempt_index": attempt_index,
+                                "operator": "noop",
+                                "offspring_count": 0,
+                                "status": "noop_control",
+                            },
+                        )
+                    )
+                    continue
+
+                if operator == "keyword_mutation":
+                    selection = session.select(operator="keyword_mutation", count=1)
+                    selected_ids = selection.selected_ids
+                    result = session.apply_keyword_mutation(
+                        selected_ids[0],
+                        domain_pool=self.approved_domain_pool.topics,
+                        ontology=self.ontology,
+                        max_keywords=max_keywords,
+                    )
+                    child_count = 0 if result.offspring is None else 1
+
+                elif operator == "mutation":
                     selection = session.select(operator="mutation", count=1)
                     selected_ids = selection.selected_ids
                     result = session.apply_mutation(selected_ids[0])

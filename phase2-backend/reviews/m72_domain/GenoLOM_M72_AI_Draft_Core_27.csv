@@ -1,0 +1,28 @@
+﻿canonical,source_surface,confidence,evidence_lo,evidence_page,rationale,in_g0,ai_decision,human_approval
+artificial intelligence,artificial intelligence,HIGH,G0_LO_045,7,Defined in the glossary and analyzed in Section 1.3.,YES,RECOMMEND_INCLUDE,PENDING
+big data,big data,HIGH,G0_LO_082,13,Defined in the glossary; discussed as a data science subject.,YES,RECOMMEND_INCLUDE,PENDING
+computer hardware,hardware,HIGH,G0_LO_038,5,Section 1.1 explicitly explains the physical components of a computer.,YES,RECOMMEND_INCLUDE,PENDING
+computer networks,computer networks,HIGH,G0_LO_135,19,The ARPANET/Internet and networks are discussed; network is defined in the glossary.,YES,RECOMMEND_INCLUDE,PENDING
+computer programming,computer programming,MEDIUM,G0_LO_030,4,Section 1.1 discusses executable programs and the history of programming; distinct from programming languages.,YES,RECOMMEND_INCLUDE,PENDING
+computer science,computer science,HIGH,G0_LO_001,1,Chapter 1 defines the discipline and uses it to organize all sections.,YES,RECOMMEND_INCLUDE,PENDING
+computer science education,computer science education,MEDIUM,G0_LO_046,7,"Discussed in the history and scope of the field, including educational uses.",YES,RECOMMEND_INCLUDE,PENDING
+computer systems,computer systems,MEDIUM,G0_LO_009,1-2,Section 1.2 explicitly lists this central area in the CS hierarchy.,YES,RECOMMEND_INCLUDE,PENDING
+computing resource,computing resource,LOW_SCOPE_REVIEW,G0_LO_043,6,Discussed in the section on what can be computed and resource requirements.,YES,RECOMMEND_INCLUDE,PENDING
+data visualization,data visualization,MEDIUM,G0_LO_049,7,Directly discussed as a way to understand data and identify correlations.,YES,RECOMMEND_INCLUDE,PENDING
+distributed computing,distributed computing,LOW_SCOPE_REVIEW,G0_LO_113,17,Named in the Chapter 1 discipline taxonomy and supported by discussion of computing across machines.,YES,RECOMMEND_INCLUDE,PENDING
+engineering,engineering,HIGH,G0_LO_002,1,Explicit 1.2 learning objective and discussion of its role in CS.,YES,RECOMMEND_INCLUDE,PENDING
+human computer interaction,human-computer interaction,HIGH,G0_LO_046,7,Defined in the glossary and discussed as a CS subfield and evaluation method.,YES,RECOMMEND_INCLUDE,PENDING
+information management,information management,MEDIUM,G0_LO_200,26,Discussed in the information science section as a central concern.,YES,RECOMMEND_INCLUDE,PENDING
+information systems,information systems,MEDIUM,G0_LO_120,17,Explicitly used in the description of questions that CS investigates.,YES,RECOMMEND_INCLUDE,PENDING
+information technology,information technology,MEDIUM,G0_LO_009,1-2,Technology and its social deployment are a recurring Chapter 1 theme.,YES,RECOMMEND_INCLUDE,PENDING
+internet,internet,HIGH,G0_LO_017,2,The chapter discusses the Internet's historical and societal role.,YES,RECOMMEND_INCLUDE,PENDING
+machine learning,machine learning,HIGH,G0_LO_082,13,Explicitly discussed as a technique in data science and AI.,YES,RECOMMEND_INCLUDE,PENDING
+mathematics,mathematics,HIGH,G0_LO_017,2,Explicit 1.2 learning objective and discussion of its role in CS.,YES,RECOMMEND_INCLUDE,PENDING
+neural networks,neural networks,HIGH,G0_LO_132,19,"Defined in the glossary, with an architectural diagram and sustained Section 1.3 discussion.",YES,RECOMMEND_INCLUDE,PENDING
+programming languages,programming language,HIGH,G0_LO_042,6,Defined in the glossary and explained as the representation of programs.,YES,RECOMMEND_INCLUDE,PENDING
+scientific computing,scientific computing,LOW_SCOPE_REVIEW,G0_LO_116,17,Named in the discipline taxonomy and supported by the computational science section.,YES,RECOMMEND_INCLUDE,PENDING
+social sciences,social sciences,MEDIUM,G0_LO_049,7,Chapter 1 explicitly discusses social-science applications of computing.,YES,RECOMMEND_INCLUDE,PENDING
+software,software,HIGH,G0_LO_009,1-2,Section 1.1 explicitly contrasts computational rules with hardware.,YES,RECOMMEND_INCLUDE,PENDING
+software engineering,software engineering,HIGH,G0_LO_009,1-2,Defined in the glossary and treated as a CS discipline.,YES,RECOMMEND_INCLUDE,PENDING
+theoretical computer science,theoretical computer science,HIGH,G0_LO_042,6,Defined in the glossary and discussed through computation and mathematical models.,YES,RECOMMEND_INCLUDE,PENDING
+turing machines,turing machine,HIGH,G0_LO_042,6,Turing's formal model is explained in the early history of computing.,YES,RECOMMEND_INCLUDE,PENDING

@@ -1,0 +1,18 @@
+extends: genome_evolution_development.yaml
+project:
+  mode: genome_evolution_m72_keyword_mutation
+  protocol_status: M7_2_draft_NOT_RUN_UNTIL_DOMAIN_APPROVED
+# C: deliberately non-executable template; supply an approved manifest by
+# creating a separate pilot config. Never point this template at a live pool.
+genome_evolution:
+  operator_weights:
+    mutation: 0.3325
+    crossover: 0.3325
+    fusion: 0.095
+    defusion: 0.0475
+    composition: 0.095
+    decomposition: 0.0475
+    keyword_mutation: 0.05
+  keyword_mutation:
+    max_keywords: 7
+    domain_pool_manifest: reviews/m72_domain/TEMPLATE_REQUIRES_APPROVAL.json

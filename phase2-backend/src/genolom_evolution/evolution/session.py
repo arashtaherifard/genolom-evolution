@@ -34,6 +34,7 @@ from .lifecycle import (
     reset_generation_state,
 )
 from .mutation import mutate_individual, MutationResult
+from .keyword_mutation import mutate_keywords, TopicResolver
 from .offspring import OffspringIdAllocator, create_offspring
 from .dna import FusionBinaryOperator
 from .fusion_defusion import (
@@ -273,6 +274,86 @@ class PriorityEvolutionSession:
         self.lineage.record(event)
         return AppliedOperatorResult(
             "mutation", result.to_dict(), child.to_dict(), event.to_dict()
+        )
+
+    def apply_keyword_mutation(
+        self,
+        parent_id: str,
+        *,
+        domain_pool: Sequence[str],
+        ontology: TopicResolver,
+        max_keywords: int = 7,
+    ) -> AppliedOperatorResult:
+        """M7.2 opt-in keyword edit; content-independent, never rate-gated.
+
+        Existing metadata mutation continues to use apply_mutation unchanged.
+        The caller must have loaded the human-approved domain pool.
+        """
+        if not self.genome_only_mode:
+            raise ValueError("Keyword mutation is restricted to genome-only mode")
+        parent = self._find(parent_id, include_pending=False)
+        eligibility = self.eligibility(parent_id, operator="keyword_mutation")
+        if not eligibility["eligible"]:
+            raise ValueError(
+                f"Parent {parent_id} is not eligible for keyword mutation: "
+                f"{eligibility['reasons']}"
+            )
+        result = mutate_keywords(
+            parent,
+            domain_pool=domain_pool,
+            ontology=ontology,
+            rng=self.evolution_rng,
+            max_keywords=max_keywords,
+        )
+        parent.generation_participations += 1
+        provenance = result.to_dict()
+        provenance["generation"] = self.generation + 1
+        if not result.applied:
+            event = EvolutionEvent(
+                event_type="keyword_mutation_not_applied",
+                generation=self.generation + 1,
+                parent_ids=(parent_id,),
+                payload=provenance,
+            )
+            self.lineage.record(event)
+            return AppliedOperatorResult(
+                "keyword_mutation", provenance, None, event.to_dict()
+            )
+
+        child = create_offspring(
+            allocator=self.allocator,
+            generation=self.generation + 1,
+            parent_ids=(parent_id,),
+            created_by="keyword_mutation",
+            target_genome=result.target_genome,
+            source_genome=parent.genome,
+            content=self._offspring_content(parent.content),
+            content_status=self._offspring_content_status(),
+            source_type=parent.source_type,
+            source_page=parent.source_page,
+            source_row_id=parent.source_row_id,
+            use_target_as_current_genome=True,
+        )
+        provenance["offspring_id"] = child.individual_id
+        child.extra.update(
+            {
+                "source_parent_id": parent_id,
+                "genetic_operator": "keyword_mutation",
+                "keyword_mutation": provenance,
+            }
+        )
+        self.pending_offspring[child.individual_id] = child
+        self._record_genome_success((parent_id,))
+        event = EvolutionEvent(
+            event_type="keyword_mutation",
+            generation=self.generation + 1,
+            individual_ids=(child.individual_id,),
+            parent_ids=(parent_id,),
+            payload=provenance,
+        )
+        self.lineage.record(event)
+        return AppliedOperatorResult(
+            "keyword_mutation", provenance, child.to_dict(), event.to_dict()
         )
 
     def apply_crossover(

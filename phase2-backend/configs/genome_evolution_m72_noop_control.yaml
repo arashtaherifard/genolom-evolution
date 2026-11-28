@@ -1,0 +1,15 @@
+extends: genome_evolution_development.yaml
+project:
+  mode: genome_evolution_m72_noop_control
+  protocol_status: M7_2_development_noop_control_not_final_results
+# B: same attempt budget as A. The noop draws consume attempts but create
+# no offspring; 5% is an expectation, not a fixed per-generation quota.
+genome_evolution:
+  operator_weights:
+    mutation: 0.3325
+    crossover: 0.3325
+    fusion: 0.095
+    defusion: 0.0475
+    composition: 0.095
+    decomposition: 0.0475
+    noop: 0.05

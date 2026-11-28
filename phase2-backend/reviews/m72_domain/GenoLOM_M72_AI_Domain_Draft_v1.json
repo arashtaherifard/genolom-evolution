@@ -1,0 +1,52 @@
+{
+  "schema_version": "m72-domain-core-review-draft-v1",
+  "approval_status": "DRAFT_AI_REVIEW_ONLY",
+  "created_at": "2026-11-28",
+  "review_method": "source-grounded AI curation of Chapter 1 text, glossary and verified CSO candidate evidence",
+  "source_generation0_sha256_reported": "600f766adbd03798f8b9e46a1416641fa6c1fbe535acd027cf5da9a2b735126b",
+  "source_reference_count": 118,
+  "topic_count": 27,
+  "topics": [
+    "artificial intelligence",
+    "big data",
+    "computer hardware",
+    "computer networks",
+    "computer programming",
+    "computer science",
+    "computer science education",
+    "computer systems",
+    "computing resource",
+    "data visualization",
+    "distributed computing",
+    "engineering",
+    "human computer interaction",
+    "information management",
+    "information systems",
+    "information technology",
+    "internet",
+    "machine learning",
+    "mathematics",
+    "neural networks",
+    "programming languages",
+    "scientific computing",
+    "social sciences",
+    "software",
+    "software engineering",
+    "theoretical computer science",
+    "turing machines"
+  ],
+  "topics_sha256": "06abf5a555e51fb56da316f2ecf457b83189f2f455b5655f33f1be3804186bbb",
+  "provenance_files": [
+    "chapter1_source_evidence.csv",
+    "GenoLOM_M72_Review_Recommendations_v3.csv",
+    "GenoLOM_M72_Step10_Consolidated_Mapping_Review.xlsx",
+    "GenoLOM_M72_Source_Crosswalk_Review.zip"
+  ],
+  "limitations": [
+    "All proposed core topics are already members of frozen T_G0; novel concept acquisition vs T_G0 is impossible for this proposed pool.",
+    "Chapter 1 strongly teaches multiple glossary concepts absent from the current CSO reference; they remain unresolved, not coerced to near neighbors.",
+    "Historical T_G0 appears to contain mapping noise (e.g. saw→surface acoustic waves); original reference is not altered.",
+    "The canonical CSO labels are reported by prior on-Mac adapter output; must be rechecked against the live adapter before freeze.",
+    "An AI recommendation is not a human educational approval; the approved-pool loader must reject this manifest."
+  ]
+}

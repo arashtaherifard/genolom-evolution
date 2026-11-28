@@ -18,6 +18,7 @@ from ..evaluation.macro import calculate_generation_macro_metrics
 from ..evaluation.reference import ReferenceConceptSet, build_reference_concept_set
 from ..evolution.lifecycle import LongevityPolicy, initialize_longevity
 from ..evolution.scheduling import GenomeGenerationPolicy
+from ..evolution.domain_pool import load_approved_domain_pool
 from ..evolution.session import PriorityEvolutionSession
 from ..tracking.evolution_exports import (
     build_genome_library,
@@ -182,6 +183,22 @@ class CompleteGenomeEvolutionRunner:
         self.config.setdefault("reproducibility", {})["seed"] = run_seed
         self.config["evolution"]["max_generations"] = generations
 
+        # Fail before creating a run directory if the experimental keyword
+        # branch has no explicit human-approved and checksum-verified pool.
+        operator_weights = self.config.get("genome_evolution", {}).get("operator_weights", {})
+        approved_pool = None
+        if float(operator_weights.get("keyword_mutation", 0.0)) > 0:
+            pool_setting = (
+                self.config.get("genome_evolution", {})
+                .get("keyword_mutation", {}).get("domain_pool_manifest")
+            )
+            if not pool_setting:
+                raise ValueError(
+                    "Keyword mutation requires genome_evolution.keyword_mutation."
+                    "domain_pool_manifest pointing to an approved, frozen manifest"
+                )
+            approved_pool = load_approved_domain_pool(root / str(pool_setting), self.ontology)
+
         output_root = root / self.config.get("outputs", {}).get("root", "outputs/runs")
         store = RunStore(output_root, run_id=run_id)
         session = PriorityEvolutionSession(generation0, self.config, seed=run_seed)
@@ -203,7 +220,9 @@ class CompleteGenomeEvolutionRunner:
             int(x)
             for x in self.config.get("coverage", {}).get("report_thresholds", [1, 2, 3, 5])
         )
-        policy = GenomeGenerationPolicy(self.config)
+        policy = GenomeGenerationPolicy(
+            self.config, ontology=self.ontology, approved_domain_pool=approved_pool
+        )
         convergence_policy = ConvergencePolicy.from_config(self.config)
 
         store.write_json_once("config.json", self.config)
@@ -224,6 +243,10 @@ class CompleteGenomeEvolutionRunner:
                 "ontology_name": str(getattr(self.ontology, "name", type(self.ontology).__name__)),
                 "scientific_status": self.config.get("project", {}).get("protocol_status"),
                 "convergence_policy": convergence_policy.to_dict(),
+                **(
+                    {"approved_keyword_domain_pool": approved_pool.to_dict()}
+                    if approved_pool is not None else {}
+                ),
             },
         )
 
