@@ -23,12 +23,15 @@ RUNS = {
 }
 EXPECTED_EVENTS = {42: 2317, 43: 2451, 44: 2393}
 EXPECTED_DIRECT = {42: 98, 43: 109, 44: 99}
-SOURCE_SHA = "4443cb3b07c0ff1af175654b9a5395b0d2f11c58bd266302e3b110c2c67176ea"
+SOURCE_SHA = "3b65bb0785d6c85023ce42501746948ff54cee317b84a583b6c2da9561d95953"
 POOL_SHA = "06abf5a555e51fb56da316f2ecf457b83189f2f455b5655f33f1be3804186bbb"
 
 
 def load_source(path: Path) -> dict[str, dict]:
-    if sha256(path.read_bytes()).hexdigest() != SOURCE_SHA:
+    data = path.read_bytes()
+    if b"\r" in data.replace(b"\r\n", b""):
+        raise ValueError(f"Unexpected standalone CR: {path}")
+    if sha256(data.replace(b"\r\n", b"\n")).hexdigest() != SOURCE_SHA:
         raise ValueError(f"G0 evidence source hash mismatch: {path}")
     by_id = {}
     with path.open(encoding="utf-8-sig", newline="") as handle:
