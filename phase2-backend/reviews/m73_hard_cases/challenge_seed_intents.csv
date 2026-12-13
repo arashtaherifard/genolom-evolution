@@ -1,0 +1,49 @@
+source_g0_id,candidate_keyword,challenge_design_intent,author_design_note
+G0_LO_024,mathematics,PARAPHRASE_POSITIVE_CANDIDATE,History of logarithms/exponents and systematic numerical calculation.
+G0_LO_026,computer programming,PARAPHRASE_POSITIVE_CANDIDATE,Lovelace used punch cards to control computation in the Analytical Engine.
+G0_LO_035,computer networks,PARAPHRASE_POSITIVE_CANDIDATE,ARPANET is described as the predecessor to the Internet.
+G0_LO_038,computer hardware,PARAPHRASE_POSITIVE_CANDIDATE,Physical parts and their computing roles are described.
+G0_LO_043,turing machines,PARAPHRASE_POSITIVE_CANDIDATE,Mathematics-based computer science and computation limits are discussed.
+G0_LO_051,computer science education,PARAPHRASE_POSITIVE_CANDIDATE,Papert advocates computers as learning media in schools.
+G0_LO_059,information technology,PARAPHRASE_POSITIVE_CANDIDATE,Digital access and connectivity inequality are described.
+G0_LO_066,social sciences,PARAPHRASE_POSITIVE_CANDIDATE,Social and political structures are central to computing for development.
+G0_LO_079,computer programming,PARAPHRASE_POSITIVE_CANDIDATE,Spreadsheets are described as a way of programming with data.
+G0_LO_086,distributed computing,PARAPHRASE_POSITIVE_CANDIDATE,Computing work is split across multiple computers.
+G0_LO_088,scientific computing,PARAPHRASE_POSITIVE_CANDIDATE,Computational models and numerical science address climate change.
+G0_LO_097,information management,PARAPHRASE_POSITIVE_CANDIDATE,"Information classification, organization and use are discussed."
+G0_LO_160,human computer interaction,PARAPHRASE_POSITIVE_CANDIDATE,People-centered design of computing solutions is discussed.
+G0_LO_168,scientific computing,PARAPHRASE_POSITIVE_CANDIDATE,Scientific inquiry is advanced using computation.
+G0_LO_179,neural networks,PARAPHRASE_POSITIVE_CANDIDATE,The singular neural-network architecture is defined.
+G0_LO_181,programming languages,PARAPHRASE_POSITIVE_CANDIDATE,The singular programming-language concept is defined.
+G0_LO_021,data visualization,HARD_NEGATIVE_CANDIDATE,Binary search algorithm is not about visualizing data.
+G0_LO_027,distributed computing,HARD_NEGATIVE_CANDIDATE,Card tabulation is not described as distributed computation.
+G0_LO_028,machine learning,HARD_NEGATIVE_CANDIDATE,Historical mechanical calculating machines do not imply ML.
+G0_LO_029,neural networks,HARD_NEGATIVE_CANDIDATE,History of military-funded computing does not explain neural networks.
+G0_LO_032,distributed computing,HARD_NEGATIVE_CANDIDATE,Foundational definition of CS does not describe distributed execution.
+G0_LO_039,software engineering,HARD_NEGATIVE_CANDIDATE,Transistor physics does not describe software engineering practices.
+G0_LO_040,machine learning,HARD_NEGATIVE_CANDIDATE,Early electronic computer construction is not ML.
+G0_LO_045,computer networks,HARD_NEGATIVE_CANDIDATE,"AI and limits of perception are discussed, not networking."
+G0_LO_057,information systems,HARD_NEGATIVE_CANDIDATE,Identity-related reflection about military work is not information-system design.
+G0_LO_080,neural networks,HARD_NEGATIVE_CANDIDATE,Spreadsheet limitations are not neural-network architectures.
+G0_LO_092,neural networks,HARD_NEGATIVE_CANDIDATE,Software engineering process is different from neural-network design.
+G0_LO_145,data visualization,HARD_NEGATIVE_CANDIDATE,Adversarial attack research does not describe visualization methods.
+G0_LO_150,distributed computing,HARD_NEGATIVE_CANDIDATE,Distributed delivery of vaccines is not computing on distributed machines.
+G0_LO_155,data visualization,HARD_NEGATIVE_CANDIDATE,Data bias is not the same as visualizing data.
+G0_LO_198,neural networks,HARD_NEGATIVE_CANDIDATE,Data science/big-data discussion does not imply neural networks.
+G0_LO_298,computer networks,HARD_NEGATIVE_CANDIDATE,Generative image model is not a computer network.
+G0_LO_008,social sciences,AMBIGUOUS_CANDIDATE,"Text broadly mentions society, but little specific social-science content."
+G0_LO_010,human computer interaction,AMBIGUOUS_CANDIDATE,"Technology interactions mentioned, but HCI not the main topic."
+G0_LO_022,computer programming,AMBIGUOUS_CANDIDATE,Recipe analogy to algorithms may or may not support programming.
+G0_LO_034,human computer interaction,AMBIGUOUS_CANDIDATE,"People affect computing, but no clear HCI technique."
+G0_LO_048,computer science education,AMBIGUOUS_CANDIDATE,Computers in education appears briefly without substantive detail.
+G0_LO_062,information systems,AMBIGUOUS_CANDIDATE,Technology access inequities could implicate systems but not precisely.
+G0_LO_067,human computer interaction,AMBIGUOUS_CANDIDATE,Design justice may overlap human-centered technology design.
+G0_LO_069,human computer interaction,AMBIGUOUS_CANDIDATE,Design Justice Network reference lacks technical HCI details.
+G0_LO_077,scientific computing,AMBIGUOUS_CANDIDATE,Interdisciplinary CS context without a specific scientific-computing method.
+G0_LO_089,scientific computing,AMBIGUOUS_CANDIDATE,The philosophy of knowledge in computer science might relate to scientific computing.
+G0_LO_095,information management,AMBIGUOUS_CANDIDATE,Biology information analogy may bear on information management.
+G0_LO_147,computer science education,AMBIGUOUS_CANDIDATE,Education listed among benefits but not described.
+G0_LO_153,information systems,AMBIGUOUS_CANDIDATE,Sharing scientific medical data may involve systems without specifying them.
+G0_LO_154,social sciences,AMBIGUOUS_CANDIDATE,"Political and social context of medical computing, disciplinary reach unclear."
+G0_LO_157,human computer interaction,AMBIGUOUS_CANDIDATE,Human-oriented fairness algorithm may or may not constitute HCI.
+G0_LO_297,computing resource,AMBIGUOUS_CANDIDATE,AI systems physical/data/labor resource discussion is broad.
