@@ -1,0 +1,13 @@
+extends: m8_step53_development.yaml
+project:
+  mode: m8_book_controls_development
+m8_step56:
+  protocol_status: development_only
+  uniform_control:
+    parent_sampling: uniform_eligible_sorted_ids_without_replacement
+    offspring_admission: all_valid_at_generation_end
+    survival: unchanged_legacy_longevity
+  sensitivity:
+    factor: selection_score
+    keyword_mutation: false
+    levels: [f1_cap, f1_raw]
