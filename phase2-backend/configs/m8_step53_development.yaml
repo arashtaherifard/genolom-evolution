@@ -1,0 +1,22 @@
+extends: genome_evolution_development.yaml
+project:
+  mode: m8_book_development
+  protocol_status: development_only_pending_s3_and_design_freeze
+evolution:
+  genome_only_mode: true
+  max_generations: 5
+  convergence:
+    enabled: false
+selection:
+  strategy: fitness_proportionate
+genome_evolution:
+  attempt_budget:
+    mode: fixed
+    value: 100
+m8_step53:
+  keyword_slot_probability: 0.05
+  composition_keywords: ordered_union_of_component_keywords
+  source_policy: proposed_source_units_s3
+  max_total_attempts: 500
+content:
+  enabled: false
