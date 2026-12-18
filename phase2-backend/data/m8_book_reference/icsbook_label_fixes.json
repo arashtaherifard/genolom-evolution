@@ -1,0 +1,367 @@
+{
+ "about": "Load-time fixes for icsbook_ontology.json v1.0 from the 14 Dec 2026 dataset review. The ontology file and split_folds.json are unchanged. ontology_split_v1_1.py applies these: 16 merged duplicates and excluded artefacts are never targets in either part, fixed_labels replace broken prefLabels, extra_labels add the plain form of parenthetical labels, and case_sensitive_labels are matched with their case kept (acronyms and 1-2 letter labels).",
+ "merge_duplicates": {
+  "algorithmic_problem_solving_": {
+   "drop": "algorithmic problem-solving",
+   "into": "algorithmic_problem_solving",
+   "into_label": "algorithmic problem solving"
+  },
+  "containers_as_a_service": {
+   "drop": "Containers as a Service",
+   "into": "container_as_a_service",
+   "into_label": "Container as a Service"
+  },
+  "critical_infrastructure_": {
+   "drop": "critical infrastructure.",
+   "into": "critical_infrastructure",
+   "into_label": "critical infrastructure"
+  },
+  "denial_of_service_attack": {
+   "drop": "denial-of-service attack",
+   "into": "denial_of_service_attacks",
+   "into_label": "Denial of Service Attacks"
+  },
+  "extended_reality": {
+   "drop": "extended reality",
+   "into": "extended_reality_xr_also_mixed_reality_mr",
+   "into_label": "extended reality (XR; also: mixed reality [MR])"
+  },
+  "mixed_reality": {
+   "drop": "mixed reality",
+   "into": "extended_reality_xr_also_mixed_reality_mr",
+   "into_label": "extended reality (XR; also: mixed reality [MR])"
+  },
+  "mixed_reality_mr_also_extended_reality_xr": {
+   "drop": "mixed reality (MR; also: extended reality [XR])",
+   "into": "extended_reality_xr_also_mixed_reality_mr",
+   "into_label": "extended reality (XR; also: mixed reality [MR])"
+  },
+  "floating_point_number": {
+   "drop": "floating point number",
+   "into": "floating_point_number_also_real_number",
+   "into_label": "floating point number (also, real number)"
+  },
+  "input_output_i_o_devices": {
+   "drop": "input/output (I/O) devices",
+   "into": "input_output_devices",
+   "into_label": "input/output devices"
+  },
+  "kuard": {
+   "drop": "Kuard",
+   "into": "kuard_kubernetes_up_and_running_demo",
+   "into_label": "Kuard (Kubernetes Up and Running Demo)"
+  },
+  "systems_software": {
+   "drop": "systems software",
+   "into": "system_software",
+   "into_label": "system software"
+  },
+  "np": {
+   "drop": "NP",
+   "into": "nondeterministic_polynomial_np_time_complexity_class",
+   "into_label": "nondeterministic polynomial (NP) time complexity class"
+  },
+  "p": {
+   "drop": "P",
+   "into": "polynomial_p_time_complexity_class",
+   "into_label": "polynomial (P) time complexity class"
+  },
+  "web_1": {
+   "drop": "Web 1.",
+   "into": "web_1_0",
+   "into_label": "Web 1.0"
+  },
+  "web_2": {
+   "drop": "Web 2.",
+   "into": "web_2_0",
+   "into_label": "Web 2.0"
+  },
+  "web_3": {
+   "drop": "Web 3.",
+   "into": "web_3_0",
+   "into_label": "Web 3.0"
+  }
+ },
+ "exclude_from_targets": {
+  "m_1_p_m": "m + (1 – p)M"
+ },
+ "fixed_labels": {
+  "blockchain_2": "Blockchain 2.0",
+  "electronic_communications_privacy_act_ecpa_of": "Electronic Communications Privacy Act of 1986"
+ },
+ "extra_labels": {
+  "advanced_package_tool_apt": [
+   "Advanced Package Tool"
+  ],
+  "bring_your_own_cloud_byoc_solution": [
+   "bring your own cloud",
+   "BYOC"
+  ],
+  "data_description_language_ddl_compiler": [
+   "data description language compiler"
+  ],
+  "decrement_operator": [
+   "decrement operator"
+  ],
+  "distributed_denial_of_service_ddos_attack": [
+   "distributed denial-of-service attack",
+   "DDoS attack",
+   "DDoS"
+  ],
+  "electronic_communications_privacy_act_ecpa_of": [
+   "Electronic Communications Privacy Act",
+   "ECPA"
+  ],
+  "exponentiation_operator": [
+   "exponentiation operator"
+  ],
+  "extended_reality_xr_also_mixed_reality_mr": [
+   "extended reality",
+   "mixed reality",
+   "XR",
+   "MR"
+  ],
+  "floating_point_number_also_real_number": [
+   "floating point number",
+   "real number"
+  ],
+  "horizontal_fragmentation_sharding": [
+   "horizontal fragmentation",
+   "sharding"
+  ],
+  "increment_operator": [
+   "increment operator"
+  ],
+  "interaction_design_ixd_patterns": [
+   "interaction design patterns",
+   "IxD patterns"
+  ],
+  "just_in_time_jit_compilation": [
+   "just-in-time compilation",
+   "JIT compilation",
+   "JIT compiler"
+  ],
+  "just_in_time_jit_translation": [
+   "just-in-time translation",
+   "JIT translation"
+  ],
+  "kuard_kubernetes_up_and_running_demo": [
+   "Kuard"
+  ],
+  "modulo_operator": [
+   "modulo operator"
+  ],
+  "nondeterministic_polynomial_np_time_complexity_class": [
+   "nondeterministic polynomial time",
+   "NP"
+  ],
+  "peer_to_peer_p2p_network": [
+   "peer-to-peer network",
+   "P2P network"
+  ],
+  "polynomial_p_time_complexity_class": [
+   "polynomial time",
+   "P"
+  ],
+  "unified_process_up_model": [
+   "Unified Process model",
+   "Unified Process"
+  ],
+  "user_experience_ux_designer": [
+   "user experience designer",
+   "UX designer"
+  ],
+  "web_application_web_app": [
+   "web application",
+   "web app"
+  ],
+  "zero_knowledge_rollup_zk_rollup": [
+   "zero-knowledge rollup",
+   "zk-rollup"
+  ],
+  "algorithmic_problem_solving": [
+   "algorithmic problem-solving"
+  ],
+  "container_as_a_service": [
+   "Containers as a Service"
+  ],
+  "denial_of_service_attacks": [
+   "denial-of-service attack",
+   "denial of service attack"
+  ],
+  "input_output_devices": [
+   "I/O devices",
+   "input/output (I/O) devices"
+  ],
+  "system_software": [
+   "systems software"
+  ]
+ },
+ "case_sensitive_labels": [
+  "2PC",
+  "ACID",
+  "ACL",
+  "ACM",
+  "ADM",
+  "ADT",
+  "AEAM",
+  "AI",
+  "AJAX",
+  "ALU",
+  "API",
+  "APT",
+  "AR",
+  "ASCII",
+  "ASDE",
+  "AWS",
+  "BASIC",
+  "BDUF",
+  "BI",
+  "BYOC",
+  "C",
+  "C#",
+  "C++",
+  "CDC",
+  "CDN",
+  "CGI",
+  "CI/CD",
+  "CISC",
+  "CLI",
+  "CLR",
+  "COMA",
+  "COPE",
+  "CPU",
+  "CR",
+  "CS",
+  "CSS",
+  "DBA",
+  "DBMS",
+  "DCL",
+  "DDL",
+  "DFS",
+  "DIMM",
+  "DLD",
+  "DML",
+  "DQ",
+  "DQL",
+  "DRAM",
+  "EA",
+  "EAF",
+  "EAM",
+  "EBP",
+  "EC",
+  "EC2",
+  "ECPA",
+  "ELF",
+  "ELSE",
+  "ENIAC",
+  "ESB",
+  "ETL",
+  "FCFS",
+  "FD",
+  "FOSS",
+  "GCC",
+  "GDPR",
+  "GIGO",
+  "GIS",
+  "GOTO",
+  "GPR",
+  "GPS",
+  "GPU",
+  "GUI",
+  "HAL",
+  "HCI",
+  "HDD",
+  "HLD",
+  "HLL",
+  "HPC",
+  "HTML",
+  "I/O",
+  "IAM",
+  "IANS",
+  "IDE",
+  "IEEE",
+  "IF",
+  "IPC",
+  "ISA",
+  "ISTE",
+  "JS",
+  "JSON",
+  "JVM",
+  "MDM",
+  "MPI",
+  "MR",
+  "MVC",
+  "MVD",
+  "NAND",
+  "NAS",
+  "NFNF",
+  "NFT",
+  "NP",
+  "NUMA",
+  "ODS",
+  "OLAP",
+  "OLTP",
+  "OMG",
+  "ORM",
+  "OS",
+  "OWASP",
+  "P",
+  "P2P",
+  "PC",
+  "PCB",
+  "PI",
+  "PID",
+  "QBE",
+  "RAID",
+  "RAM",
+  "RDD",
+  "RDS",
+  "REST",
+  "RISC",
+  "ROI",
+  "RPC",
+  "RR",
+  "SAN",
+  "SDK",
+  "SDLC",
+  "SIEM",
+  "SMEs",
+  "SMP",
+  "SMT",
+  "SOA",
+  "SP",
+  "SQL",
+  "SQM",
+  "SRAM",
+  "SRPT",
+  "SSD",
+  "START",
+  "STCF",
+  "TCO",
+  "TDD",
+  "THEN",
+  "TLB",
+  "TOGAF",
+  "TRM",
+  "TSP",
+  "UI",
+  "UI/UX",
+  "UMA",
+  "UML",
+  "UNIQUE",
+  "UX",
+  "VCS",
+  "VLAN",
+  "VLANs",
+  "VM",
+  "VR",
+  "W3C",
+  "WSS",
+  "Web",
+  "XR",
+  "YARN",
+  "ZKP",
+  "ZKPs"
+ ]
+}

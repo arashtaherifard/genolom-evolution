@@ -1,0 +1,2622 @@
+{
+  "status": "PROPOSED_SOURCE_ONLY_ARCHIVED_ROW_EXTRACTION_UNION_NOT_FROZEN",
+  "dataset_sha256": "600f766adbd03798f8b9e46a1416641fa6c1fbe535acd027cf5da9a2b735126b",
+  "method": "Archived full strict-syntactic hits per original LO, sorted union per proposed source bucket; no ontology labels, fold, targets or score consulted; not a new concatenated-section extraction.",
+  "original_top7_check_count": 298,
+  "per_lo": {
+    "G0_LO_001": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "c94816b4f0b21aca15ff70a8085b3951ed29fa1ed5e4f668b10e4861a7cac97b",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_002": {
+      "keywords": [
+        "engineering"
+      ],
+      "source_text_sha256": "c213703cf84f9fb8bd4cd88545127bdafc5823e38e350f89aad5bbe6539398b4",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_003": {
+      "keywords": [],
+      "source_text_sha256": "624b004483dbb12ec17d1e8dd570639275bde43200e86f9fd8cb346a432b4bcc",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_004": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "817ab666a6fc5754900e1cd71bedbf640925e915dbb6c55fa4554817a92f0e99",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_005": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "02950bbdebd875986c0c21a7801224f84d47517f1c4be6c79104bb97882c3880",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_006": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "ac6c8d7a4524b0e6fa0ffbc44c36c2048d64973099beff48474180d5e7112fc2",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_007": {
+      "keywords": [],
+      "source_text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_008": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "f526a0a5a312a2e025c7ff096927ce60ca3bd1d3b7020bc1815d1c344316c4e1",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_009": {
+      "keywords": [
+        "computer science",
+        "computer systems",
+        "cyberattacks",
+        "cybersecurity",
+        "data management system",
+        "high-level programming language",
+        "hybrid clouds",
+        "information technology",
+        "operating systems",
+        "programming languages",
+        "secure software",
+        "software",
+        "software architecture patterns",
+        "software engineering",
+        "software reengineering",
+        "system architectures",
+        "web application development"
+      ],
+      "source_text_sha256": "fa062e80b3937a41d49ed3126967eee728cd2ac8ef631dc8e25e789c4775b666",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_010": {
+      "keywords": [
+        "cell phone",
+        "computer science",
+        "credit cards"
+      ],
+      "source_text_sha256": "04f399f5abe4f593701223d5227b079a3a4d6f4a3786e54b254a96bf4bb490b4",
+      "source_bucket_proposed": "s1_0"
+    },
+    "G0_LO_011": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "817ab666a6fc5754900e1cd71bedbf640925e915dbb6c55fa4554817a92f0e99",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_012": {
+      "keywords": [
+        "learning objectives"
+      ],
+      "source_text_sha256": "301b843724f10ba740cee6f3a1c67ec9828e73e12f9f84017b8188ec6115541d",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_013": {
+      "keywords": [],
+      "source_text_sha256": "0630345d854d8de278b01558d0be16dc663d9377606a3b76ef8619a10bacb90d",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_014": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "5316f7de46e70016525aac2e1f5da6ebc14358131ac7f0b21b1c71c6f03462cd",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_015": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "6920c4b607e0a1574a089754063c02f9cd1f1fc5a102d945b5967d02ae173bb9",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_016": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "093648001951e6ff7093214aca2ba4bcc0ac80f3801b84e9522afb0dcffcbfc8",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_017": {
+      "keywords": [
+        "computer science",
+        "engineering",
+        "internet",
+        "mathematics",
+        "online shopping"
+      ],
+      "source_text_sha256": "bd84b67e5a9308b3c2a9015f72484ea31978209781d47901c831a3b1a3ff6e7c",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_018": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "b6e1926a0890733eddce1b2832395f1bae524a938d7403aa6e739753589af7b0",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_019": {
+      "keywords": [],
+      "source_text_sha256": "a30a34e75f6ce14dc5a4ef290ecafd334185651224d09d2f7b91e39de35dd033",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_020": {
+      "keywords": [
+        "multiplication"
+      ],
+      "source_text_sha256": "106188c4daa7d4fcfb69be44790a38f78a16fc765431563186fa6c77e98fd89c",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_021": {
+      "keywords": [],
+      "source_text_sha256": "4dadef89f40a6beb8d32ad83ab519988bcd4ab840c833ad3811f074933a416ca",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_022": {
+      "keywords": [],
+      "source_text_sha256": "f376c4010200866fb258eb26f4dd64fbec9211307e0762b3539cb6d1a9ca6abf",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_023": {
+      "keywords": [],
+      "source_text_sha256": "c6837b40587f95a4fb398f227552d1470e478b774b957c841d93c9f470b13a4f",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_024": {
+      "keywords": [],
+      "source_text_sha256": "859da3ddc4b97d3d98d6ccd4eca08a47b9ae35987e991c83edff81f8de5893b1",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_025": {
+      "keywords": [
+        "engine"
+      ],
+      "source_text_sha256": "dd633ffd4d9bfb424ee2b86229fec52506f6db8428f16b525ed6c58c4149a683",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_026": {
+      "keywords": [
+        "engine"
+      ],
+      "source_text_sha256": "9c8f8c1ef34ac3dd11b050cb71d35d6a89c0e9dce3f11db49f695e710c1e0c37",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_027": {
+      "keywords": [
+        "correlation analysis"
+      ],
+      "source_text_sha256": "569ea28c92c5b8fac2ddfa34e151486b4c3e16d231a0f046f44676d9c0dd98c4",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_028": {
+      "keywords": [],
+      "source_text_sha256": "50f94f13114d827c670fb35bdb128f7329690968e26ea6f3fa4b9bbdcc593cdc",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_029": {
+      "keywords": [
+        "computer science",
+        "guidance system",
+        "mathematics"
+      ],
+      "source_text_sha256": "b5c519bd63109badc93d73e7d2c86fa180a20eb994e5f245a84594975ef9b828",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_030": {
+      "keywords": [
+        "computer programming",
+        "computer science",
+        "mathematics",
+        "optimization"
+      ],
+      "source_text_sha256": "4c2eb183206fa27b6d838ba656602ad317750cbcaab74a067ed3d45ddfcc66f0",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_031": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "b7198c9d08cbdf85c2f32610543910482ac7305152c6f91912412bb430b6b144",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_032": {
+      "keywords": [
+        "computer programming",
+        "computer science",
+        "computer systems",
+        "numerical methods",
+        "university"
+      ],
+      "source_text_sha256": "fea0ca73ffd0e433291f3e62aee4610b058f775529e1217a22666b87e0915535",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_033": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "30c1226d88b64c22f056b88edd38d5f6f6a2d5983f87d7753300ca5bfa53fe09",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_034": {
+      "keywords": [
+        "computer science",
+        "computer systems",
+        "social media",
+        "software"
+      ],
+      "source_text_sha256": "a4054996962b5c396f789c692588f219f66bcfad1d0c07f5d83e96a1c46b7fb1",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_035": {
+      "keywords": [
+        "communication",
+        "internet"
+      ],
+      "source_text_sha256": "8b25b224fb9e48d038f84d48c5089fbe027c287ffd03afb7ce8f06c66b6815f0",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_036": {
+      "keywords": [
+        "internet"
+      ],
+      "source_text_sha256": "84cec162ecb4aa3e71d993ebf4c872a08b84fdebfe60aa72c5b601379bc7c22d",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_037": {
+      "keywords": [],
+      "source_text_sha256": "2f713a84173cf1bb67e7defd6acb755cd87d4ba797c165dd7f937ddbbfd3e1f4",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_038": {
+      "keywords": [
+        "computer hardware",
+        "computer science"
+      ],
+      "source_text_sha256": "b0d69aa5be3a2f6bad1c2b0cb8cbbac2c731b135b86bc70b2672878eef3142a1",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_039": {
+      "keywords": [
+        "computer hardware",
+        "engineers",
+        "mobile devices",
+        "smart phones"
+      ],
+      "source_text_sha256": "bed161248db984859a9b12cd76893b7fde5d00d6749f0a392d452f9af2966915",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_040": {
+      "keywords": [
+        "computer hardware",
+        "general purpose",
+        "numerical integrations"
+      ],
+      "source_text_sha256": "4e4c32d5cb29b848b504d5def7781472aab3f4c8679e968ae3178f10434ad273",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_041": {
+      "keywords": [],
+      "source_text_sha256": "605da5c22156df87d11346ebc6aa3aad93a790a91327f4d7c273f3f5ca82c289",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_042": {
+      "keywords": [
+        "programming languages",
+        "software",
+        "theoretical computer science",
+        "turing machines"
+      ],
+      "source_text_sha256": "b9476a36c3b5ebe6efd1db9c2cdceb7af2cbe28e9a7d096eee7413b02f6fe3bf",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_043": {
+      "keywords": [
+        "computer hardware",
+        "computer science",
+        "computing resource",
+        "mathematics",
+        "software",
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "f02dbff54236f8dab734a177d5bead5aa84379eaebccd38ea12cb0d4b010bb45",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_044": {
+      "keywords": [
+        "human emotion",
+        "human motions"
+      ],
+      "source_text_sha256": "c62af9f4846b912d059c3541150bd12388ca57a228c450a6b5454ec5768ecfab",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_045": {
+      "keywords": [
+        "artificial intelligence",
+        "chaotic systems"
+      ],
+      "source_text_sha256": "b0203d26db15abc5d1f61eebaf359c659d282e439a551f79f447db1d4becad98",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_046": {
+      "keywords": [
+        "artificial intelligence",
+        "computer hardware",
+        "computer science",
+        "computer science education",
+        "general purpose",
+        "human computer interaction",
+        "internet",
+        "mathematics",
+        "social aspect",
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "b0e7dcc4c8b3832f54ae0da2f4fd40b2baf63fc557661ec672a4479791aa4f81",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_047": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "6e2908e15b33da108871a9647c0e78713df6a639629795f98e82e49a853b452f",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_048": {
+      "keywords": [
+        "computer science",
+        "education"
+      ],
+      "source_text_sha256": "57c90729aa711528a7cb552efe1b79deb1aaf9b9b6d6a1c395024a5d6878dcb2",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_049": {
+      "keywords": [
+        "communication",
+        "computer science",
+        "data visualization",
+        "education",
+        "engineering",
+        "fortran (programming language)",
+        "mathematics",
+        "programming languages",
+        "reasoning",
+        "social sciences",
+        "translation systems"
+      ],
+      "source_text_sha256": "07d7d69cfa163e32a5493803b42ea8dba157b42463eca26014451f43a355ba66",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_050": {
+      "keywords": [
+        "computer science",
+        "computer science curricula",
+        "computer science education",
+        "faculty",
+        "software",
+        "software development",
+        "university"
+      ],
+      "source_text_sha256": "cbbc6c2134bed81991b475730a173aba8c2ebd3796e4687f5bba3be60dfa0f92",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_051": {
+      "keywords": [
+        "internet"
+      ],
+      "source_text_sha256": "9385ed208170fd5d08dbc32161857a6c845d0a88e9aab3a387ccb213dc1429cf",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_052": {
+      "keywords": [],
+      "source_text_sha256": "d535d95b7785092dd9112c29d6b8a12b1a4d7672f4649f563ead3c26398dd938",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_053": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "700ae93e9bcfb81d71f5fb51ae04d2b49333e6eab8aed1da838ceeeb9344d6e7",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_054": {
+      "keywords": [],
+      "source_text_sha256": "cdc26e644c5f9b5c3cce7288ce9014bbdef0a543f35363fa68a675e6338b0b19",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_055": {
+      "keywords": [
+        "blogs",
+        "computer science",
+        "internet",
+        "personal computing",
+        "social media",
+        "software"
+      ],
+      "source_text_sha256": "f5ce05e9e92c7104d0d8511da7fb651bd703aec1617b5728b48663fd10a2e47b",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_056": {
+      "keywords": [
+        "computer science",
+        "contracts",
+        "education",
+        "hispanic"
+      ],
+      "source_text_sha256": "e14932370ac3a643f9d0b9d2ef8b9719463c224e63a0d97eba3d89dec02a1edf",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_057": {
+      "keywords": [],
+      "source_text_sha256": "46f1fe7c2ec174c20522aabedcff741572f52755d2ab228e42c637700fc64db0",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_058": {
+      "keywords": [
+        "african american",
+        "african americans",
+        "internet",
+        "social media",
+        "software"
+      ],
+      "source_text_sha256": "2e3befdc63cfa1d6acec68636d678408f10cceea9df58c23ece53a803c43836c",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_059": {
+      "keywords": [
+        "computer science",
+        "education",
+        "internet",
+        "optimization",
+        "socioeconomic status"
+      ],
+      "source_text_sha256": "280b8429f803e6d5c01a04f91607b7551e465cc8a896abcf561cffab1c4f48bb",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_060": {
+      "keywords": [
+        "computer science",
+        "correlation analysis",
+        "education"
+      ],
+      "source_text_sha256": "6ca26831a955c961aa8994be64a34ffb02bce75f13fa523ffa2aee9c082ec734",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_061": {
+      "keywords": [],
+      "source_text_sha256": "7365c8ee2c9406893a5aa1ad21340cefa45997eee9d05a7fbe8c79e02493a25f",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_062": {
+      "keywords": [
+        "computer science",
+        "internet",
+        "telephone",
+        "telephone networks"
+      ],
+      "source_text_sha256": "d993a1c81b026b75d7fe8bf16b76a367cf764082b5adeb48517fe33565085ebe",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_063": {
+      "keywords": [
+        "computer hardware",
+        "curricula",
+        "education",
+        "internet",
+        "learning environments",
+        "social sciences",
+        "software"
+      ],
+      "source_text_sha256": "5d8dbfa10af4a8f892120d5c60a28bba93f31be2bd560735a86d38ff42cd4d0e",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_064": {
+      "keywords": [],
+      "source_text_sha256": "c1fa132deb304ee543929a42f5edd514829d8ae3ce100dd48681c1a420ed904b",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_065": {
+      "keywords": [
+        "commerce",
+        "hacking",
+        "identity theft",
+        "internet",
+        "online shopping",
+        "phishing",
+        "purchase",
+        "sales"
+      ],
+      "source_text_sha256": "52e09a15d91e4e0331940e8fedc4e44e597f6f8731836feea76dfffdc6952345",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_066": {
+      "keywords": [],
+      "source_text_sha256": "d2b3b3dafa47f732dfe4c81ad7747f334d2efc56fb23d949d85440fa43505ae6",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_067": {
+      "keywords": [],
+      "source_text_sha256": "955ac427a7ccf9646cebf61339a6335925ff605efee4695e46b861fa91a25e4f",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_068": {
+      "keywords": [
+        "ad hoc networks"
+      ],
+      "source_text_sha256": "979aafa3d950ea69ee1b03f5fe05acdecbc6c8bae037a24646f2c610e804f683",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_069": {
+      "keywords": [],
+      "source_text_sha256": "0ce9e3e8cc22048c7a1c395845eb37e43b2faa67a45c1161f17c94a613a89f88",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_070": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "02950bbdebd875986c0c21a7801224f84d47517f1c4be6c79104bb97882c3880",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_071": {
+      "keywords": [
+        "learning objectives"
+      ],
+      "source_text_sha256": "301b843724f10ba740cee6f3a1c67ec9828e73e12f9f84017b8188ec6115541d",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_072": {
+      "keywords": [],
+      "source_text_sha256": "0630345d854d8de278b01558d0be16dc663d9377606a3b76ef8619a10bacb90d",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_073": {
+      "keywords": [],
+      "source_text_sha256": "8b22c69534b69d0ecff24eaf46ef00460639d74e3f34c2239521bcc39a44e2ec",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_074": {
+      "keywords": [
+        "computer science",
+        "engineering",
+        "mathematics"
+      ],
+      "source_text_sha256": "e0a6275d7f4f9d3a7a5a533d4f6d03f36f019075a9f4f2dc63067c9fd7d4952a",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_075": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "c1d89c2679aab37d28f6a251509e3d8d934163db8a2572538a54b4ecb939c642",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_076": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "3797532ee51c4b1882eb3d082791f21d64a2817f6434a6f37ec9b49deec676d7",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_077": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "37c048196a3554c7886a1985813e710e5a27bf1ee10b26e201cc8d54ad14ca85",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_078": {
+      "keywords": [],
+      "source_text_sha256": "f25168f39ae8524b871a9d59789010663cead6d43368f303d7fd41533a6c8e2c",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_079": {
+      "keywords": [],
+      "source_text_sha256": "adb86fcb2e1ce43870b3110e88a598f285ab90f99f9265a8f6f5a8d8c9ee5204",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_080": {
+      "keywords": [
+        "software",
+        "software project"
+      ],
+      "source_text_sha256": "3e0e64ce1de840fd949409ac6ffd97c5f8aa0e5ae10b98a54354b0ea6fba62a9",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_081": {
+      "keywords": [
+        "data management",
+        "software"
+      ],
+      "source_text_sha256": "2805c5d626379fa05942d3bd4a35eb0c0a70573c0036bad7025eae374d93a163",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_082": {
+      "keywords": [
+        "artificial intelligence",
+        "big data",
+        "domain knowledge",
+        "email",
+        "extracting information",
+        "internet",
+        "machine learning",
+        "social media"
+      ],
+      "source_text_sha256": "1122ee0297e37be9519a3174cd002fe3550fc18eedaedcd87588b160854fdde4",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_083": {
+      "keywords": [
+        "facebook"
+      ],
+      "source_text_sha256": "48ec46dde54d103482ec63493b8d0ceb9b3a4395af4f006a5b6e4832cc9e139d",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_084": {
+      "keywords": [],
+      "source_text_sha256": "6162120230494b5bfe73975562a05092558b1542ad695b65aa7781b337937a17",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_085": {
+      "keywords": [
+        "computer science",
+        "engineering",
+        "software"
+      ],
+      "source_text_sha256": "7f176b878e4808d575fd5bb0666c0f716d236546a10bef7bb4fb945e33da21e3",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_086": {
+      "keywords": [
+        "computer hardware",
+        "software"
+      ],
+      "source_text_sha256": "20d5bf46802197781bead9f1cee119687c26078a00304ea1926889912d2ecced",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_087": {
+      "keywords": [],
+      "source_text_sha256": "fc8bd1c3d64d99f4b4506108f4f45727c13acfd466f1d4bdaf4e2f40bfb88fe8",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_088": {
+      "keywords": [
+        "computer science",
+        "engineers",
+        "optimization",
+        "peak power"
+      ],
+      "source_text_sha256": "d83728faf73b957ea2cefb398c859d73bd570a6b3601bfce5327970489eef5b1",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_089": {
+      "keywords": [
+        "computer science",
+        "engineering"
+      ],
+      "source_text_sha256": "d519ff00c22842d576adc5843b18f035c7386b632f72960f16da9a01276d3e52",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_090": {
+      "keywords": [
+        "computer science",
+        "engineering",
+        "mathematics"
+      ],
+      "source_text_sha256": "1b33d0432f1de562f2ec2d6ea51ee5b92f3800665c87a625fb0121f912f141e4",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_091": {
+      "keywords": [
+        "mathematics",
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "9d759dce85924625c3c6e7bc7cc4a36731b9068387a1b05350e1e3749251ae21",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_092": {
+      "keywords": [
+        "engineering",
+        "software",
+        "software engineering",
+        "software reengineering"
+      ],
+      "source_text_sha256": "bb48af39d7977f4667a55724c81a68851b526afe5bc0e0b5015cbc4fa1ec815c",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_093": {
+      "keywords": [
+        "computer systems",
+        "human computer interaction"
+      ],
+      "source_text_sha256": "6d0bc079433d5c4602136cef96c8f3b7cde4785ed54ff96ad1092bbabb4ac026",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_094": {
+      "keywords": [],
+      "source_text_sha256": "8495b982d49d1afb592c40cb0e33072a8b1b078bfca5d93310edfde835496d35",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_095": {
+      "keywords": [
+        "communication"
+      ],
+      "source_text_sha256": "4c9a87a825d0322dbb6a97497f8a1adb4dbf4132304fd3dd9c92addbc9c00058",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_096": {
+      "keywords": [
+        "computer hardware",
+        "computer science",
+        "genome",
+        "human genome",
+        "virus"
+      ],
+      "source_text_sha256": "ed61f87501a09b04763bf80edf2ee7d4bb53b6a6a601161b74ff58c870bd44aa",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_097": {
+      "keywords": [
+        "classification",
+        "communication",
+        "internet",
+        "libraries",
+        "social media"
+      ],
+      "source_text_sha256": "7af35bde7d2195f5efe97964b2d1185d6b48174a96bd423cbc2ba9c469deec5a",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_098": {
+      "keywords": [
+        "social media"
+      ],
+      "source_text_sha256": "589c515970ad561176b40be2a56460b463e32d540343f0b20b5358c67c19ad18",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_099": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "4604911bcdf0b7ef659095909e72151a67b3f6b4ef01a3aaf892d330782bef3b",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_100": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "0f99b0a385e038253e7b972f925590009772eebeb75f19f6a94e37d8a62b8335",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_101": {
+      "keywords": [
+        "bioinformatics",
+        "computer science",
+        "cybersecurity",
+        "mathematics",
+        "social sciences"
+      ],
+      "source_text_sha256": "30b586717b88cbfac32c9ada959c08ab668a830a8999778ee337277311edcc3c",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_102": {
+      "keywords": [
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "7f6ec93eae70a1d9720c69a34b5598b9f6ad8e980c62ba9c287a96f3a031e7d6",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_103": {
+      "keywords": [],
+      "source_text_sha256": "4ca8c280a50e4f96fc4586dcf685af510da4442faf15c7f2d63bad04a06e670a",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_104": {
+      "keywords": [],
+      "source_text_sha256": "9c663e88c55b0dc1d99c6e99acfa67fa07ec2f4d7c37c0b89490cffb7011a51e",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_105": {
+      "keywords": [],
+      "source_text_sha256": "c131186357151498f8757c045e13d7b1f980343218e45a39bb37ccd0e295b14b",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_106": {
+      "keywords": [
+        "formal methods",
+        "programming languages"
+      ],
+      "source_text_sha256": "52eb309769de6e652939f9e58cef8ccbbec0155192d16ffa908c786d408aa7f8",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_107": {
+      "keywords": [
+        "computer systems"
+      ],
+      "source_text_sha256": "415c2f6150b570bf615f3d2d14cbf8ac59f1b2304a8cb5640c85ef7abf6ba7da",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_108": {
+      "keywords": [],
+      "source_text_sha256": "cd74053c54816e473883dede0ad3b152f38a41995409eade6b42704919bb1359",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_109": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "35ceef9555daa483561bc06c14356c52c6756e5de26a30fa8a09d6d622c734fc",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_110": {
+      "keywords": [],
+      "source_text_sha256": "ab2c47c3c77fa34185f902af6d30cd8dd6376a392a95152b4cb53d57fc04e62d",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_111": {
+      "keywords": [],
+      "source_text_sha256": "8f6fb4eb7f42c0e245e29e63f5b82cc3ba19852681d1ed9aed291f59cf75ec0e",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_112": {
+      "keywords": [],
+      "source_text_sha256": "61d2afe2349913ce5b96de2556ffe0f14deb1e86cdfeda218e0a3d83a35670c7",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_113": {
+      "keywords": [
+        "distributed computing"
+      ],
+      "source_text_sha256": "27573f7806086a353a789e3cf71c2a70b6d9c64594a98792831bfd6d95f21789",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_114": {
+      "keywords": [],
+      "source_text_sha256": "a874fca87cdd5e4e677086421a024eba3831c31f72451a6e5080e66bbd772ee9",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_115": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "0d3be4a5bfa2c17a70d281d313341b31a26a71b3e7407ed8cd09ff3d4977c5ab",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_116": {
+      "keywords": [
+        "scientific computing"
+      ],
+      "source_text_sha256": "2711debf58ffa248f0532585a7058fbe12cbf92b9dfcf8e4e634fed55d3dda29",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_117": {
+      "keywords": [
+        "human computer interaction"
+      ],
+      "source_text_sha256": "b138250606a4654d69d2e0473d18ff089794a815e81167b9bf933e2bf096865f",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_118": {
+      "keywords": [
+        "software engineering",
+        "software reengineering"
+      ],
+      "source_text_sha256": "859a00e1e402839bdaaa742dcaef8521592bb422824b8a78f0424b88ba6dc5ed",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_119": {
+      "keywords": [
+        "computer science",
+        "computer systems",
+        "human computer interaction",
+        "mathematics",
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "f4eac4a2e045c29ff6964e581a699a91b050e286f307d989ea2c32c0290a3697",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_120": {
+      "keywords": [
+        "artificial intelligence",
+        "computer science",
+        "computer systems",
+        "distributed computing",
+        "information systems",
+        "machine learning",
+        "self-driving auto"
+      ],
+      "source_text_sha256": "09bdd50a3a028976c417650cfa84274a3b377e8fc2414b01cd74688253bbb660",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_121": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "ac6c8d7a4524b0e6fa0ffbc44c36c2048d64973099beff48474180d5e7112fc2",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_122": {
+      "keywords": [
+        "learning objectives"
+      ],
+      "source_text_sha256": "301b843724f10ba740cee6f3a1c67ec9828e73e12f9f84017b8188ec6115541d",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_123": {
+      "keywords": [],
+      "source_text_sha256": "0630345d854d8de278b01558d0be16dc663d9377606a3b76ef8619a10bacb90d",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_124": {
+      "keywords": [],
+      "source_text_sha256": "de5639b408a8cb5ab9145a9ce5c7f6a5085c57b3261c37df9f341fe1bf45441e",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_125": {
+      "keywords": [],
+      "source_text_sha256": "622e5ce794bf1cddef8a64b4f370d59d9a1fea9e30e2338ea1e14cb8f81a5fc9",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_126": {
+      "keywords": [],
+      "source_text_sha256": "9f95499cdc815c5c2e55f9b39c5202093fad96fa5463f991ef7921359fda7b85",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_127": {
+      "keywords": [
+        "computer science",
+        "computer systems",
+        "social media"
+      ],
+      "source_text_sha256": "d6184712569142818d93bf55694d01f41e7dd3e7d9dc90e3602666aa4b63df98",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_128": {
+      "keywords": [],
+      "source_text_sha256": "52dc2a51e7aba0b109c8adff07bc35ba14ed2828c798d63c002037a91300e5c7",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_129": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "d2df8a7266a138727cf54944b5d3b7c5d12abfd4396cbb9b1fa84c504915c418",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_130": {
+      "keywords": [
+        "artificial intelligence",
+        "cognitive process",
+        "lighting conditions",
+        "machine learning"
+      ],
+      "source_text_sha256": "d9cbe49c7c7ecc49a1918e9934a31216e6de8feab93e0537728504925c840d5a",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_131": {
+      "keywords": [
+        "artificial intelligence",
+        "robots"
+      ],
+      "source_text_sha256": "f15f9008bd256771286ea378741ceba3b4d5569ce911414c642054a96bfb5ccb",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_132": {
+      "keywords": [
+        "complex networks",
+        "neural networks"
+      ],
+      "source_text_sha256": "08b7931126649c512affcfbe094065b5ac860369e78f723fe4ca107b66f9bebf",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_133": {
+      "keywords": [
+        "computer science",
+        "human visual systems",
+        "neural networks"
+      ],
+      "source_text_sha256": "3182d501f18d1b31ae157bf3cd251f171af22038f7725af457d59eda455b69d5",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_134": {
+      "keywords": [
+        "hidden layers",
+        "neural networks",
+        "output layer",
+        "sensor data"
+      ],
+      "source_text_sha256": "dc273655efb9df7705cb0f1ff3fbf8b5b43462a82b9883083797381ea372d00b",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_135": {
+      "keywords": [
+        "cognitive science",
+        "computer networks",
+        "computer systems",
+        "internet",
+        "neural networks",
+        "optimization problems",
+        "software"
+      ],
+      "source_text_sha256": "1238df02a226210cc2645b0246e4bed49aa35e5a42103e0126390eb2fb96966f",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_136": {
+      "keywords": [
+        "computer systems",
+        "neural networks"
+      ],
+      "source_text_sha256": "e833b7f03e3b568f117b95d6c75258b3f4d6d22226310a65393403d1c71852b1",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_137": {
+      "keywords": [
+        "surface acoustic waves"
+      ],
+      "source_text_sha256": "2135f962b075852ffb328e083ddce6cbf0a67b18556c1792b32488417e10e5ea",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_138": {
+      "keywords": [],
+      "source_text_sha256": "59067427b32c82fe8a4292e0c2d129c3280cc9908bff26b8d4fada08ada6122d",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_139": {
+      "keywords": [
+        "ai applications",
+        "big data",
+        "internet",
+        "medical images",
+        "neural networks"
+      ],
+      "source_text_sha256": "d40f7802be1962fa0a35d68bbdebebfcb1c41f0a080a71d89588a9151ec02f26",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_140": {
+      "keywords": [],
+      "source_text_sha256": "023a9bca4cd7003de4a1a95693fd4267d4a879f363f4ff4e8c1933313b1fab07",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_141": {
+      "keywords": [
+        "neural networks",
+        "optimization problems"
+      ],
+      "source_text_sha256": "1dc3c914f22ea18aea42f331812cb36676efb7f917a857c3d2e895a1bd8e7696",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_142": {
+      "keywords": [
+        "explainable ai",
+        "neural networks",
+        "self-driving auto"
+      ],
+      "source_text_sha256": "597744b37be287de6ef8cc7056a3c7b7d465c28fdda5f49257b70949f80131d2",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_143": {
+      "keywords": [
+        "artificial intelligence",
+        "neural networks",
+        "self-driving auto"
+      ],
+      "source_text_sha256": "8d1538fd3c825c2b7ce574b1d5792fce0552d1b329ded518ee109ff1b539b659",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_144": {
+      "keywords": [
+        "computer hardware",
+        "computer science",
+        "software"
+      ],
+      "source_text_sha256": "881f93487627ded3e54dd55178264101027159f3e62edd61f4d0de8e8fb1863a",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_145": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "6cb1673b2699414eb04a647750f6725d7e92aefeded3ffc2577aa0b0d7f80a40",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_146": {
+      "keywords": [],
+      "source_text_sha256": "62346600f18fa1c1fd84afc31e8d14fed6367caa2d221bd5ebcbcfe92f17a0ed",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_147": {
+      "keywords": [
+        "computer science",
+        "education"
+      ],
+      "source_text_sha256": "82875caf255cfa76325b97e93490516b9c5a3a84faed553cd36b995c9375387e",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_148": {
+      "keywords": [
+        "virus"
+      ],
+      "source_text_sha256": "8092aee9163ebfabd32f911b68b8d6a9955487a36ec23e9c1c7145dff75c2b94",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_149": {
+      "keywords": [],
+      "source_text_sha256": "75487915be7992b36c24174bbaf267475129f692355f6524ef2794305d6f1bae",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_150": {
+      "keywords": [
+        "sensors"
+      ],
+      "source_text_sha256": "1b926e637c1538abc8bb314eaeaee964c08190633965d6c5221d9e45efd61270",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_151": {
+      "keywords": [],
+      "source_text_sha256": "1a7d871092f2ba476fa7cf7cad8d7f0fb55cf5e5af174d908062c37bd057d7bb",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_152": {
+      "keywords": [
+        "computer science",
+        "virus"
+      ],
+      "source_text_sha256": "8d3c0c451b8ea365f2b488deefc0014ff56ddf4aa6ac551d9abbfafc6cfe58bf",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_153": {
+      "keywords": [
+        "internet",
+        "navigation systems",
+        "robots"
+      ],
+      "source_text_sha256": "7aef2989c5c7b233b8260942f5c1a60f526d02be760ceb3fa58e374a2b21107f",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_154": {
+      "keywords": [],
+      "source_text_sha256": "dc8a27e65525812aad620c50ffa6f6929256cceecfe983274e14e1680ea78ba8",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_155": {
+      "keywords": [],
+      "source_text_sha256": "a8ccabda84f6904cac65fd0978fa3cc312e4edd8b1e4eec40bf1c392c39e9b85",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_156": {
+      "keywords": [
+        "asian continental ancestry group",
+        "facebook",
+        "social media"
+      ],
+      "source_text_sha256": "7260ab4965496c02f9e693d4f51c4f8ebc29dac9347824b089299fad2b255724",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_157": {
+      "keywords": [],
+      "source_text_sha256": "a341eb24601726c3cc9df0270f0dc83feb7c635152d053f64aa2d6f6ab33b529",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_158": {
+      "keywords": [],
+      "source_text_sha256": "9133598a2178e08f1af409dd6917c434ba93948c6b25608ede99a590fdfe8e20",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_159": {
+      "keywords": [],
+      "source_text_sha256": "1dd8e18172cf86dac92cf28dada41be3174f12e7e0e4ed60c43b78cffce0dca0",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_160": {
+      "keywords": [],
+      "source_text_sha256": "5d02ccbefdb6e10f7847abf6ef81f8dc5dde1b5f546738a11ada9356c28f8a05",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_161": {
+      "keywords": [
+        "physical resources"
+      ],
+      "source_text_sha256": "d414b06864fb6bc0e324aa6cb34842e66bed5b8c2ebbab51e480f5a092709ccf",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_162": {
+      "keywords": [],
+      "source_text_sha256": "705ac13fe43013d054ee11dd5e911da7825a6d0ecebb79e6796b3e4102abd759",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_163": {
+      "keywords": [],
+      "source_text_sha256": "44258fecc39d5f0b0ca337441a9f8a8f293e79c78101866de00eaafb39bb24fa",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_164": {
+      "keywords": [],
+      "source_text_sha256": "a58ee055820be6710275e01a2d6e9c4ce39bea203cc226c13766937d4b0dae66",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_165": {
+      "keywords": [],
+      "source_text_sha256": "38b9ed986e5d25360873e3a6b716d298b9a333b23fd27e23fa304bfa4c35b91b",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_166": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "329a7146c1370a766a55736948b3e3eb692b0907bab7a249f283f0e240a05a22",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_167": {
+      "keywords": [
+        "big data"
+      ],
+      "source_text_sha256": "9b29439e9d76a597361bdaf47de34ca3984947e1932e1677e5cec7c246ed022f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_168": {
+      "keywords": [],
+      "source_text_sha256": "0edd4401a18e19bec0473b8c696d18dcf3c0fa6eb725df074cb5112c437d11a3",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_169": {
+      "keywords": [],
+      "source_text_sha256": "e64560a0c4e7e3e4da213e72090bd85afa11e11702e2ef816bc30ca3e81b7c43",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_170": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "13403ffb24ee6d9a96807e1eb9b7bae7e484d5f5e12c247d96ed1c0fc43b14fc",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_171": {
+      "keywords": [],
+      "source_text_sha256": "4812a376f9c7be968f3264d102ba1e95c880196556e5646dbc3d7e9f6b1bd543",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_172": {
+      "keywords": [
+        "extracting information"
+      ],
+      "source_text_sha256": "ab82590cafd58a7e19f0cac873753d77554dc322730b9caaf7f269d304bb1a03",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_173": {
+      "keywords": [
+        "computer hardware"
+      ],
+      "source_text_sha256": "bcf2f4e239e3513359e8d644fdd0526ddb253f04dbf681878ad295a6237c120e",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_174": {
+      "keywords": [
+        "computer science",
+        "human computer interaction",
+        "social aspect"
+      ],
+      "source_text_sha256": "ed60c33d67d5baeb893fa50fe29ff85444c70612cdaa5f6d58b48e7bdb68b6ce",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_175": {
+      "keywords": [],
+      "source_text_sha256": "b0bca942fc892a2682e033ff686fed452168b2932fc81f584a08e72937efe21e",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_176": {
+      "keywords": [],
+      "source_text_sha256": "f87f3eb3ffc2153d8eb755685b54f43270800cfbbf4a3742e18d53f36cc6fcd6",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_177": {
+      "keywords": [],
+      "source_text_sha256": "075d0fd5724d38ce34c9ac41ce3b4d656bb2284696a3082c32e9cd8da1d04386",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_178": {
+      "keywords": [],
+      "source_text_sha256": "82f6e9a0bd5203145cf7a34c307b1489c0489968d50ac60703f4c7da20fb4a14",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_179": {
+      "keywords": [
+        "neural networks"
+      ],
+      "source_text_sha256": "2ad31da62140420ed40ab33bd6b0adf64a5a3fd02da97415b3dca2df39766690",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_180": {
+      "keywords": [],
+      "source_text_sha256": "df6a3b54c8278257bdad0e1b8b0678614cc74489394b82589a98d030d2f532cd",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_181": {
+      "keywords": [
+        "interpreter",
+        "programming languages"
+      ],
+      "source_text_sha256": "d2630e9540fd5fcaface98d2058245b3c11e3b42939e7041efd455e7de5e46fd",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_182": {
+      "keywords": [],
+      "source_text_sha256": "077853767fd710917fd5adb9122f259e9974a4c7debdfc1e7bfdc47d55e1a78d",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_183": {
+      "keywords": [
+        "software"
+      ],
+      "source_text_sha256": "5c7417bf5f396c36eabccb92d79c488e0a38632fb4cc54e67204060f13fea0d4",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_184": {
+      "keywords": [
+        "computer science",
+        "software",
+        "software engineering",
+        "software reengineering"
+      ],
+      "source_text_sha256": "803a220f00271f9c607b7e68eb8de77656e0d092d65a167784a09befc2c734b2",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_185": {
+      "keywords": [],
+      "source_text_sha256": "5a49e84e8a3e7e436d01a1ef81c212c43d382f5267d3d02798f044868d4fc586",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_186": {
+      "keywords": [
+        "computer hardware"
+      ],
+      "source_text_sha256": "f4cf236f2fff44f565873b1b3733b04fa961d248596d49c3c92ea2a1629404c0",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_187": {
+      "keywords": [],
+      "source_text_sha256": "88899f000ce16efddb6f0443540ce7ca8d2a18b39bb601e869d18c9e9a23e8a0",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_188": {
+      "keywords": [
+        "software",
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "1a8fe1838c1d71ab08f7bd7e7fb93943356260d7e9b2b9a96fefbe7476ab2b09",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_189": {
+      "keywords": [],
+      "source_text_sha256": "04c7e511039ce49372fa1107d705ba393ed760da9722a17a77e1f331c88d9b1f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_190": {
+      "keywords": [],
+      "source_text_sha256": "b3e52b794fcc12c85e30583844ee9f9577b94c887a2f3605718757daea610a15",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_191": {
+      "keywords": [],
+      "source_text_sha256": "8e76a94ac8320d515375e625bef1829238b097ecbd33611b59eeefd4ffefebfb",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_192": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "817ab666a6fc5754900e1cd71bedbf640925e915dbb6c55fa4554817a92f0e99",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_193": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "e202e7ff32ca8a4a7b88310296fabeb364403a68fc2e534904d1fe3a22d592bd",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_194": {
+      "keywords": [
+        "computer hardware",
+        "computer science",
+        "internet",
+        "software"
+      ],
+      "source_text_sha256": "070019f1b00a1df4bccca32d505b79902245ddb743d0a07c2d4ed8812d34a7ed",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_195": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "52bfc82402d35aa0f2ab633ad0fb4ad4433da4255d7f66453c60b43da25d7037",
+      "source_bucket_proposed": "s1_1"
+    },
+    "G0_LO_196": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "02950bbdebd875986c0c21a7801224f84d47517f1c4be6c79104bb97882c3880",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_197": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "569d53bb4001239faa6105cbbe6bf6c0286f1cf99999b26b6a4466755117279f",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_198": {
+      "keywords": [
+        "big data",
+        "extracting information"
+      ],
+      "source_text_sha256": "f4c7def38e771737c5ba1449c7389f655c5f1a193bd24115958789bb32326c56",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_199": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "ed04c27abb7682c870ac52e77e92cef3db44347fac04ad61fe6e9235c6582617",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_200": {
+      "keywords": [
+        "computer science",
+        "information exchanges",
+        "information management"
+      ],
+      "source_text_sha256": "1e2e93cb75caf06a2288783676c10f7606e9b66b329460e8a20710ba2dc6b0f4",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_201": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "c29dce9bba07776e9d907d72f8c15ca7fba67128e73aa4d2e4ffbec387c2028d",
+      "source_bucket_proposed": "s1_2"
+    },
+    "G0_LO_202": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "ac6c8d7a4524b0e6fa0ffbc44c36c2048d64973099beff48474180d5e7112fc2",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_203": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "422905416437d1fc55d9b61ed41419fa75485e036810d8bdde654e7f127e7de3",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_204": {
+      "keywords": [
+        "artificial intelligence",
+        "big data",
+        "computer networks",
+        "computer science",
+        "internet",
+        "neural networks"
+      ],
+      "source_text_sha256": "ffbc64b59bccb78e5fd6f2739ba87c754eddf0b12fd1fd7e0c225396d8afdc18",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_205": {
+      "keywords": [
+        "computer science",
+        "neural networks"
+      ],
+      "source_text_sha256": "3ee0bb65854764f9427d33dc42fa0d357ca67c8077351c26bfb070f4c7334ac7",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_206": {
+      "keywords": [
+        "computer science",
+        "logistics"
+      ],
+      "source_text_sha256": "1290942ae3f4308ca40577b6d719c1e01b91fa9fc93d442473bafc8556e2a59b",
+      "source_bucket_proposed": "s1_3"
+    },
+    "G0_LO_207": {
+      "keywords": [],
+      "source_text_sha256": "a9462ccaade8179d4fbbdaa0f3763d0ef2d361ed21c4fa96c132ec526f7dda6e",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_208": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "fb6c028091d79f14f3a6cd2896b7e9ddf802582bb2a49324006dc19b11a85d2f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_209": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "30a3b626838fd6709116f036106b4cfe75511d513ec9cd570ec2ab296ce80d22",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_210": {
+      "keywords": [
+        "engineering"
+      ],
+      "source_text_sha256": "32318aa2443c08a6665e8e8b5017f4135bb6768847a0a21f1d8baf0f2f770d81",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_211": {
+      "keywords": [],
+      "source_text_sha256": "c8a6c0d6cd586e59afd09fa6e3aea0ca564c08f60b76b379ddd784025d70ff40",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_212": {
+      "keywords": [
+        "engineering"
+      ],
+      "source_text_sha256": "4686acaa872ad580c69337b48c735790e6fd9c6050a1bc36c56bfa0845f0f641",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_213": {
+      "keywords": [],
+      "source_text_sha256": "750f00953356802c20f27be8410660292ca3caaeb3975560d970eda762353be1",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_214": {
+      "keywords": [],
+      "source_text_sha256": "0a7ae5868ec3fe9e171d6df34a8280c2a688b4a0b9b36e88128052f48b07bd9e",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_215": {
+      "keywords": [],
+      "source_text_sha256": "88fd08dc8e1438dfb3bba608c4bf3347631f33581757ba79a8e03c4c83c07447",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_216": {
+      "keywords": [],
+      "source_text_sha256": "609491380abbc4502f4c1390ce0e7d02c4dbc00b8393373eef20ea4f765e7e78",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_217": {
+      "keywords": [
+        "computer hardware"
+      ],
+      "source_text_sha256": "f4b71eb1717929b21fccec89666e49dc40fdffaaea15adebd68802410cfa2a2d",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_218": {
+      "keywords": [],
+      "source_text_sha256": "d9102a1c633790ed7364a1a04e291df920383e2e6ee31b58a9b49697354e6dbf",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_219": {
+      "keywords": [
+        "software"
+      ],
+      "source_text_sha256": "a410f7bdf517a3eb3b058fc96de0018b03fbe39740a8d3448e67f6391d44b520",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_220": {
+      "keywords": [],
+      "source_text_sha256": "54411c4b2f143e30985b9a9890f9db735e10934b38177055a5c7e0099cce5425",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_221": {
+      "keywords": [],
+      "source_text_sha256": "2b98b3c9cb10adc435963041c1a3783eb4e77f8c6e79a9ebe489cd241ec43eaa",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_222": {
+      "keywords": [],
+      "source_text_sha256": "80da22bf26232eb13d5845b48307195e000292e7c2385cabda437e4e971bf1a5",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_223": {
+      "keywords": [],
+      "source_text_sha256": "bf119ef280167d049d816b01ae6c8a7f189bce86574926e37bb1e6862f9c1b93",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_224": {
+      "keywords": [],
+      "source_text_sha256": "f76413d40ab07f2790772499bf427597c3d5e2c1c2b3c62931be92e0f60f3325",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_225": {
+      "keywords": [],
+      "source_text_sha256": "f5604f7358fca46f0078e984870aad3def16f59c895f9e2a0ca4e0e9a8f2f493",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_226": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "803b3eb2b6af027151950019f2d5ede506a6636a9eafd262b27c23e3f834056f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_227": {
+      "keywords": [],
+      "source_text_sha256": "b1eb2ec8ac9f31ff7918231e67f96e6deda83a9ff33ed2c67443f1df81e5ed14",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_228": {
+      "keywords": [],
+      "source_text_sha256": "0800ff13a2530aa73d0d3227545330dedad1b35a8cf5cf259e47d60e9250e0ea",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_229": {
+      "keywords": [
+        "programming languages"
+      ],
+      "source_text_sha256": "6e5f5884f6f4e00da836b7fa0b4f6fd5fc7ca85ed9b86893d907fb9de0a64279",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_230": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "34fe0207ed83e6f8170044b767c3c54a07d05b5e962fb003a255963b4d372dff",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_231": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "b4c5ac0428563ce1866d8e01be99592141a917a34dc2504c4a01143984a95b8f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_232": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "4e62ee12fc202fbe7131abeb3a090e88b1229c023e5f13f78f949684d238f7ba",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_233": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "5985bbbec052ff1d310d7ee1d0ffb5896060ea7ee6b114374c8f9acdb5489dc0",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_234": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "059381c0267fb6e8ec2ca0daa9340450c4f280231403a59f5344e0c273530365",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_235": {
+      "keywords": [],
+      "source_text_sha256": "a5fcde281a51b8917844e73de3b3fe35b663f60d8dec88298185aacecce774d2",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_236": {
+      "keywords": [
+        "computer science",
+        "social aspect"
+      ],
+      "source_text_sha256": "f23f920268d46f10e341c40f5f6b223654c8efa5168f80114b6971d8644de652",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_237": {
+      "keywords": [],
+      "source_text_sha256": "288778f0db351d7d03575d934ad36a14fea632445f7107b091d806c07a0cccb8",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_238": {
+      "keywords": [
+        "computer science",
+        "software"
+      ],
+      "source_text_sha256": "40a58d3e86bf71b4db17a79113103121037d9f88e61285b1045a2684c12b1593",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_239": {
+      "keywords": [
+        "extracting information"
+      ],
+      "source_text_sha256": "ffc7ab75cfbdbab54241d5ec92953e445c8e4beebd3de39bf61fb779ca6a1d7f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_240": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "62fb009d418099977054c5f443608632b9ee6fe57176765085fcb4462081f207",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_241": {
+      "keywords": [],
+      "source_text_sha256": "fbf81f8e6329a1b469d1eead97928a6188d6c9b8da8becf03e2ab6b861243f69",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_242": {
+      "keywords": [
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "a8a7767ddfd44c3c3e1fd843e2ba3bdf7c4bad6b4c4ec1d7c2c7fd06e105a829",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_243": {
+      "keywords": [],
+      "source_text_sha256": "d9603a7616f00e8d06e16916dbade5c001231a49ee8ce1e0dd647485f6b20543",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_244": {
+      "keywords": [],
+      "source_text_sha256": "aa90a6f241121093f02bd984814e7927cf4e4d8acb2a65aefadb94b641a4efa6",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_245": {
+      "keywords": [
+        "computer science",
+        "information technology"
+      ],
+      "source_text_sha256": "53faa92baf4037e4275be0da917156898755b598297e6bd073682d8fe4bf26cc",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_246": {
+      "keywords": [],
+      "source_text_sha256": "fbf81f8e6329a1b469d1eead97928a6188d6c9b8da8becf03e2ab6b861243f69",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_247": {
+      "keywords": [
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "a8a7767ddfd44c3c3e1fd843e2ba3bdf7c4bad6b4c4ec1d7c2c7fd06e105a829",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_248": {
+      "keywords": [],
+      "source_text_sha256": "d9603a7616f00e8d06e16916dbade5c001231a49ee8ce1e0dd647485f6b20543",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_249": {
+      "keywords": [],
+      "source_text_sha256": "aa90a6f241121093f02bd984814e7927cf4e4d8acb2a65aefadb94b641a4efa6",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_250": {
+      "keywords": [],
+      "source_text_sha256": "ed7d46b59bcd234cff229117f906c6c723d459fe0546b69f3c149e051ba023e6",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_251": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "ef0cfd4a3cdd77e3c0758453257059f432dcf2b634dd720ffcab73acdb310b5e",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_252": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "8b7ca055c07c16714e48bff16907ad6c72d55cba5de4c12d408ce544ce8348b6",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_253": {
+      "keywords": [],
+      "source_text_sha256": "fdf5b0fd69a16d6048a82ee77c24188af881540e6562f770b315cd068c65a684",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_254": {
+      "keywords": [],
+      "source_text_sha256": "14c3ed8a54dd227c6e77a58878db7a4cba09dfa008e11d34af91e9a3324c807f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_255": {
+      "keywords": [
+        "neural networks"
+      ],
+      "source_text_sha256": "4460d5ad797749c22f94a5e8dedcf4cac0361ab5027c55f2ec1c207e59ebb261",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_256": {
+      "keywords": [],
+      "source_text_sha256": "7341853305d31c796f4dc4c985c5356cabad38a78be2753315c8175c3c8c8920",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_257": {
+      "keywords": [],
+      "source_text_sha256": "d8f3b5e527baf3d700a2810379e5f1352fe17e2d3a93342eac225f1313f27d7b",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_258": {
+      "keywords": [
+        "software"
+      ],
+      "source_text_sha256": "69a636008d6b941b044bd92fc2aa1c2d5d610d31d0e82d5d01b145960744cd97",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_259": {
+      "keywords": [],
+      "source_text_sha256": "6e2b2448e14de4a827ccbf9565ef7edde2e360c8b225bb805899f24506bf6f0b",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_260": {
+      "keywords": [],
+      "source_text_sha256": "a8f17cf1ba6f9156ed75dfe595639ecb4127229913cd685a667fe34a1fdd12e4",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_261": {
+      "keywords": [
+        "image generation"
+      ],
+      "source_text_sha256": "612bd3010bd5f5cc8f742771b9495af58ad225f6d77d4904b4b18022fd8795b3",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_262": {
+      "keywords": [],
+      "source_text_sha256": "d11a0fb87a0599c740bc1aadd834504f8ceb497c3b3a5203bd0106572f326599",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_263": {
+      "keywords": [],
+      "source_text_sha256": "4b0173405eab4100d0ff492c56286b33d55a883af3dfebf3d20dbee9905af27c",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_264": {
+      "keywords": [
+        "artificial intelligence",
+        "neural networks"
+      ],
+      "source_text_sha256": "3396d3a9180a1575ea5d1fc1447aea72df57556e171838447cb011c72440728a",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_265": {
+      "keywords": [
+        "neural networks"
+      ],
+      "source_text_sha256": "1fdc3560aaed7ede990fd95a75d9b8dc06fe6a4bba17ab69a07508f7b185336c",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_266": {
+      "keywords": [],
+      "source_text_sha256": "d097e0e70623e200c068d0aedb318cc7c650862640426fa2b0c7aca7f2ac76f0",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_267": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "9533d83fc069032671503e6e37536fa659fb35a53859fac1ab5e843f1d4accab",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_268": {
+      "keywords": [
+        "theoretical computer science"
+      ],
+      "source_text_sha256": "4e6907e9c0d3fa5f2df602472126ab9f0f32b06a7c3af1abe19c9b525a51428d",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_269": {
+      "keywords": [
+        "education",
+        "reasoning"
+      ],
+      "source_text_sha256": "dde74cb9893d4e294596cf045e7daabb48f53f1d61f2dd83748064648b33f5fc",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_270": {
+      "keywords": [],
+      "source_text_sha256": "7c79e18a7adadaa4820c6147ca570f1b1ee09dee0b8d3f30d2fe4740dd0fd5e9",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_271": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "0e4669b1c06147fb4178359e2f03c241aae0f467387591166e65704a82604c94",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_272": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "760e08501bd6b2b9783f3ef2ad266b01a3862c10147be6df6211b4dcba743a9d",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_273": {
+      "keywords": [],
+      "source_text_sha256": "de0815edd9d28b85c0b7118f773c7cfda26b0f27779171c5a58ffca367de8223",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_274": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "d2cb77f7eefd4fcefe956d50faf73199f731d29e9356684478cdd66b995a9e43",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_275": {
+      "keywords": [
+        "self-driving auto"
+      ],
+      "source_text_sha256": "ead28a1652eefe9a98f6744db2ff2d441d7a2be871e8487e52ace2d0ec5ff468",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_276": {
+      "keywords": [],
+      "source_text_sha256": "dd82cf0b2da30d615b3939a7c8e984b90aecc88659022fba9d371df134746bca",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_277": {
+      "keywords": [
+        "program debugging"
+      ],
+      "source_text_sha256": "7bf5d59a9403568d91679da51801c4064dea55f057d6d0063cf2500c6583d963",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_278": {
+      "keywords": [],
+      "source_text_sha256": "486ada040dbd8eb926fefa882462f832d350e7a0eecfc512c4bfb94b6fc46797",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_279": {
+      "keywords": [
+        "mathematics"
+      ],
+      "source_text_sha256": "bc2e725c0a1144333c446ce85292ed0c2dfd43f1bda06ec62664677a4e6e5de4",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_280": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "517baed159e1c27b95a29876270e630bf0afddc6028481128d1aa21405b06b94",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_281": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "2bf35306b3a7ac20c14e801458b4526701f43784552fdafd84467c0c0b518aca",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_282": {
+      "keywords": [],
+      "source_text_sha256": "d83eb5c1897e7c803f1d6151321189fadbe9c1b7f2ab1e811a3336765279c2e8",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_283": {
+      "keywords": [],
+      "source_text_sha256": "6c32e97281221107e7d0b5a1baea7737e618256962d05684d9904327d975f5c5",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_284": {
+      "keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ],
+      "source_text_sha256": "cb5f33ca8a54a54857b8c9441c5ddda4b70c1f00e55b67c6db40aedfd4ed0eab",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_285": {
+      "keywords": [],
+      "source_text_sha256": "afb99d07ab4b2bb3831de039740ec78bd5441754e185f8de6be386b86ed66ce1",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_286": {
+      "keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ],
+      "source_text_sha256": "656788cde6dfd2206229a269b4a2c6a9940bd630be82a98658717502ee908c56",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_287": {
+      "keywords": [
+        "artificial intelligence",
+        "intelligent systems",
+        "machine learning"
+      ],
+      "source_text_sha256": "47a97c31a21330989e9ff195a481ab12ee30b137190fb67496000cff6268600c",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_288": {
+      "keywords": [],
+      "source_text_sha256": "73123e1acf824f25f2f5a35150ba0d17fcbc803ed48df549e5e05d93b6cbb6fd",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_289": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "c28a9fdcb12957b6edf10c3ae8c1d140496f50663c14c21d77264fbc5c43527f",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_290": {
+      "keywords": [
+        "internet"
+      ],
+      "source_text_sha256": "99c1a3630b364f0e2b42a952574b904a60c262a8b441752c6340cfe81e834ead",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_291": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "e1113bd30755f20f3f158ceb6bfd8ae00838ef423700fe4be6d5549b4eee9620",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_292": {
+      "keywords": [
+        "computer science",
+        "mathematics"
+      ],
+      "source_text_sha256": "c3485783ab75a40f8068ce4116e055f648e7965c6f03e2e89957a40e26cf83d0",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_293": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "04d8a0024632bfaa963733b009f3da899d267bee444540832375a39a6388d271",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_294": {
+      "keywords": [
+        "artificial intelligence"
+      ],
+      "source_text_sha256": "c9adb60ccce944b4ff0b5e83bc6f3b209ec77e93a6aefa19c3bd8e15340ba3e8",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_295": {
+      "keywords": [],
+      "source_text_sha256": "d181843c9a23c1f1343b91fb1667544cb41c64e70ec65e2f39cd2efc165c2279",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_296": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "e0afeb2474bb07c7c4135d9e363109bf63fefc232739dcf3e36b174004cc1f09",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_297": {
+      "keywords": [
+        "computer science"
+      ],
+      "source_text_sha256": "8ff7a55e632537dddf4e8f8e9937ce15324cfe5e8a35e7233a1744bae0804a0a",
+      "source_bucket_proposed": "ch1_review"
+    },
+    "G0_LO_298": {
+      "keywords": [
+        "internet",
+        "natural languages",
+        "neural networks"
+      ],
+      "source_text_sha256": "5e8b8c70b75f6014849b780abe5a4622556cc8bb0fc693a4d9448db887783676",
+      "source_bucket_proposed": "ch1_review"
+    }
+  },
+  "section_pools": {
+    "ch1_review": {
+      "keywords": [
+        "artificial intelligence",
+        "big data",
+        "computer hardware",
+        "computer science",
+        "education",
+        "engineering",
+        "extracting information",
+        "human computer interaction",
+        "image generation",
+        "information technology",
+        "intelligent systems",
+        "internet",
+        "interpreter",
+        "machine learning",
+        "mathematics",
+        "natural languages",
+        "neural networks",
+        "program debugging",
+        "programming languages",
+        "reasoning",
+        "self-driving auto",
+        "social aspect",
+        "software",
+        "software engineering",
+        "software reengineering",
+        "theoretical computer science"
+      ],
+      "keyword_pool_sha256": "bd6dbf42b769994781c221fb583e6a47261b89c6bb3243c85d40a6b27c5b6901",
+      "source_lo_ids": [
+        "G0_LO_162",
+        "G0_LO_163",
+        "G0_LO_164",
+        "G0_LO_165",
+        "G0_LO_166",
+        "G0_LO_167",
+        "G0_LO_168",
+        "G0_LO_169",
+        "G0_LO_170",
+        "G0_LO_171",
+        "G0_LO_172",
+        "G0_LO_173",
+        "G0_LO_174",
+        "G0_LO_175",
+        "G0_LO_176",
+        "G0_LO_177",
+        "G0_LO_178",
+        "G0_LO_179",
+        "G0_LO_180",
+        "G0_LO_181",
+        "G0_LO_182",
+        "G0_LO_183",
+        "G0_LO_184",
+        "G0_LO_185",
+        "G0_LO_186",
+        "G0_LO_187",
+        "G0_LO_188",
+        "G0_LO_189",
+        "G0_LO_190",
+        "G0_LO_191",
+        "G0_LO_207",
+        "G0_LO_208",
+        "G0_LO_209",
+        "G0_LO_210",
+        "G0_LO_211",
+        "G0_LO_212",
+        "G0_LO_213",
+        "G0_LO_214",
+        "G0_LO_215",
+        "G0_LO_216",
+        "G0_LO_217",
+        "G0_LO_218",
+        "G0_LO_219",
+        "G0_LO_220",
+        "G0_LO_221",
+        "G0_LO_222",
+        "G0_LO_223",
+        "G0_LO_224",
+        "G0_LO_225",
+        "G0_LO_226",
+        "G0_LO_227",
+        "G0_LO_228",
+        "G0_LO_229",
+        "G0_LO_230",
+        "G0_LO_231",
+        "G0_LO_232",
+        "G0_LO_233",
+        "G0_LO_234",
+        "G0_LO_235",
+        "G0_LO_236",
+        "G0_LO_237",
+        "G0_LO_238",
+        "G0_LO_239",
+        "G0_LO_240",
+        "G0_LO_241",
+        "G0_LO_242",
+        "G0_LO_243",
+        "G0_LO_244",
+        "G0_LO_245",
+        "G0_LO_246",
+        "G0_LO_247",
+        "G0_LO_248",
+        "G0_LO_249",
+        "G0_LO_250",
+        "G0_LO_251",
+        "G0_LO_252",
+        "G0_LO_253",
+        "G0_LO_254",
+        "G0_LO_255",
+        "G0_LO_256",
+        "G0_LO_257",
+        "G0_LO_258",
+        "G0_LO_259",
+        "G0_LO_260",
+        "G0_LO_261",
+        "G0_LO_262",
+        "G0_LO_263",
+        "G0_LO_264",
+        "G0_LO_265",
+        "G0_LO_266",
+        "G0_LO_267",
+        "G0_LO_268",
+        "G0_LO_269",
+        "G0_LO_270",
+        "G0_LO_271",
+        "G0_LO_272",
+        "G0_LO_273",
+        "G0_LO_274",
+        "G0_LO_275",
+        "G0_LO_276",
+        "G0_LO_277",
+        "G0_LO_278",
+        "G0_LO_279",
+        "G0_LO_280",
+        "G0_LO_281",
+        "G0_LO_282",
+        "G0_LO_283",
+        "G0_LO_284",
+        "G0_LO_285",
+        "G0_LO_286",
+        "G0_LO_287",
+        "G0_LO_288",
+        "G0_LO_289",
+        "G0_LO_290",
+        "G0_LO_291",
+        "G0_LO_292",
+        "G0_LO_293",
+        "G0_LO_294",
+        "G0_LO_295",
+        "G0_LO_296",
+        "G0_LO_297",
+        "G0_LO_298"
+      ]
+    },
+    "s1_0": {
+      "keywords": [
+        "cell phone",
+        "computer science",
+        "computer systems",
+        "credit cards",
+        "cyberattacks",
+        "cybersecurity",
+        "data management system",
+        "engineering",
+        "high-level programming language",
+        "hybrid clouds",
+        "information technology",
+        "operating systems",
+        "programming languages",
+        "secure software",
+        "software",
+        "software architecture patterns",
+        "software engineering",
+        "software reengineering",
+        "system architectures",
+        "web application development"
+      ],
+      "keyword_pool_sha256": "dbf95302d3c78132e7f568c8e5784c212e1d42496df65d79e2da2cf6be7e80ae",
+      "source_lo_ids": [
+        "G0_LO_001",
+        "G0_LO_002",
+        "G0_LO_003",
+        "G0_LO_004",
+        "G0_LO_005",
+        "G0_LO_006",
+        "G0_LO_007",
+        "G0_LO_008",
+        "G0_LO_009",
+        "G0_LO_010"
+      ]
+    },
+    "s1_1": {
+      "keywords": [
+        "ad hoc networks",
+        "african american",
+        "african americans",
+        "artificial intelligence",
+        "blogs",
+        "chaotic systems",
+        "commerce",
+        "communication",
+        "computer hardware",
+        "computer programming",
+        "computer science",
+        "computer science curricula",
+        "computer science education",
+        "computer systems",
+        "computing resource",
+        "contracts",
+        "correlation analysis",
+        "curricula",
+        "data visualization",
+        "education",
+        "engine",
+        "engineering",
+        "engineers",
+        "faculty",
+        "fortran (programming language)",
+        "general purpose",
+        "guidance system",
+        "hacking",
+        "hispanic",
+        "human computer interaction",
+        "human emotion",
+        "human motions",
+        "identity theft",
+        "internet",
+        "learning environments",
+        "learning objectives",
+        "mathematics",
+        "mobile devices",
+        "multiplication",
+        "numerical integrations",
+        "numerical methods",
+        "online shopping",
+        "optimization",
+        "personal computing",
+        "phishing",
+        "programming languages",
+        "purchase",
+        "reasoning",
+        "sales",
+        "smart phones",
+        "social aspect",
+        "social media",
+        "social sciences",
+        "socioeconomic status",
+        "software",
+        "software development",
+        "telephone",
+        "telephone networks",
+        "theoretical computer science",
+        "translation systems",
+        "turing machines",
+        "university"
+      ],
+      "keyword_pool_sha256": "cd0071e4d37b9200f7c54867955780d04147aee995dc116c1c9ea461f520d68e",
+      "source_lo_ids": [
+        "G0_LO_011",
+        "G0_LO_012",
+        "G0_LO_013",
+        "G0_LO_014",
+        "G0_LO_015",
+        "G0_LO_016",
+        "G0_LO_017",
+        "G0_LO_018",
+        "G0_LO_019",
+        "G0_LO_020",
+        "G0_LO_021",
+        "G0_LO_022",
+        "G0_LO_023",
+        "G0_LO_024",
+        "G0_LO_025",
+        "G0_LO_026",
+        "G0_LO_027",
+        "G0_LO_028",
+        "G0_LO_029",
+        "G0_LO_030",
+        "G0_LO_031",
+        "G0_LO_032",
+        "G0_LO_033",
+        "G0_LO_034",
+        "G0_LO_035",
+        "G0_LO_036",
+        "G0_LO_037",
+        "G0_LO_038",
+        "G0_LO_039",
+        "G0_LO_040",
+        "G0_LO_041",
+        "G0_LO_042",
+        "G0_LO_043",
+        "G0_LO_044",
+        "G0_LO_045",
+        "G0_LO_046",
+        "G0_LO_047",
+        "G0_LO_048",
+        "G0_LO_049",
+        "G0_LO_050",
+        "G0_LO_051",
+        "G0_LO_052",
+        "G0_LO_053",
+        "G0_LO_054",
+        "G0_LO_055",
+        "G0_LO_056",
+        "G0_LO_057",
+        "G0_LO_058",
+        "G0_LO_059",
+        "G0_LO_060",
+        "G0_LO_061",
+        "G0_LO_062",
+        "G0_LO_063",
+        "G0_LO_064",
+        "G0_LO_065",
+        "G0_LO_066",
+        "G0_LO_067",
+        "G0_LO_068",
+        "G0_LO_069",
+        "G0_LO_192",
+        "G0_LO_193",
+        "G0_LO_194",
+        "G0_LO_195"
+      ]
+    },
+    "s1_2": {
+      "keywords": [
+        "artificial intelligence",
+        "big data",
+        "bioinformatics",
+        "classification",
+        "communication",
+        "computer hardware",
+        "computer science",
+        "computer systems",
+        "cybersecurity",
+        "data management",
+        "distributed computing",
+        "domain knowledge",
+        "email",
+        "engineering",
+        "engineers",
+        "extracting information",
+        "facebook",
+        "formal methods",
+        "genome",
+        "human computer interaction",
+        "human genome",
+        "information exchanges",
+        "information management",
+        "information systems",
+        "internet",
+        "learning objectives",
+        "libraries",
+        "machine learning",
+        "mathematics",
+        "optimization",
+        "peak power",
+        "programming languages",
+        "scientific computing",
+        "self-driving auto",
+        "social media",
+        "social sciences",
+        "software",
+        "software engineering",
+        "software project",
+        "software reengineering",
+        "theoretical computer science",
+        "virus"
+      ],
+      "keyword_pool_sha256": "81b78681781a73058a5bc3e1d36277010ed5e20caf6f7cfa472c3d9dbdfd2040",
+      "source_lo_ids": [
+        "G0_LO_070",
+        "G0_LO_071",
+        "G0_LO_072",
+        "G0_LO_073",
+        "G0_LO_074",
+        "G0_LO_075",
+        "G0_LO_076",
+        "G0_LO_077",
+        "G0_LO_078",
+        "G0_LO_079",
+        "G0_LO_080",
+        "G0_LO_081",
+        "G0_LO_082",
+        "G0_LO_083",
+        "G0_LO_084",
+        "G0_LO_085",
+        "G0_LO_086",
+        "G0_LO_087",
+        "G0_LO_088",
+        "G0_LO_089",
+        "G0_LO_090",
+        "G0_LO_091",
+        "G0_LO_092",
+        "G0_LO_093",
+        "G0_LO_094",
+        "G0_LO_095",
+        "G0_LO_096",
+        "G0_LO_097",
+        "G0_LO_098",
+        "G0_LO_099",
+        "G0_LO_100",
+        "G0_LO_101",
+        "G0_LO_102",
+        "G0_LO_103",
+        "G0_LO_104",
+        "G0_LO_105",
+        "G0_LO_106",
+        "G0_LO_107",
+        "G0_LO_108",
+        "G0_LO_109",
+        "G0_LO_110",
+        "G0_LO_111",
+        "G0_LO_112",
+        "G0_LO_113",
+        "G0_LO_114",
+        "G0_LO_115",
+        "G0_LO_116",
+        "G0_LO_117",
+        "G0_LO_118",
+        "G0_LO_119",
+        "G0_LO_120",
+        "G0_LO_196",
+        "G0_LO_197",
+        "G0_LO_198",
+        "G0_LO_199",
+        "G0_LO_200",
+        "G0_LO_201"
+      ]
+    },
+    "s1_3": {
+      "keywords": [
+        "ai applications",
+        "artificial intelligence",
+        "asian continental ancestry group",
+        "big data",
+        "cognitive process",
+        "cognitive science",
+        "complex networks",
+        "computer hardware",
+        "computer networks",
+        "computer science",
+        "computer systems",
+        "education",
+        "explainable ai",
+        "facebook",
+        "hidden layers",
+        "human visual systems",
+        "internet",
+        "learning objectives",
+        "lighting conditions",
+        "logistics",
+        "machine learning",
+        "medical images",
+        "navigation systems",
+        "neural networks",
+        "optimization problems",
+        "output layer",
+        "physical resources",
+        "robots",
+        "self-driving auto",
+        "sensor data",
+        "sensors",
+        "social media",
+        "software",
+        "surface acoustic waves",
+        "virus"
+      ],
+      "keyword_pool_sha256": "668ecb5c4001fb0ed24d9e6f23a38d09fd7dbd65332b4330422ec7f68e63ad88",
+      "source_lo_ids": [
+        "G0_LO_121",
+        "G0_LO_122",
+        "G0_LO_123",
+        "G0_LO_124",
+        "G0_LO_125",
+        "G0_LO_126",
+        "G0_LO_127",
+        "G0_LO_128",
+        "G0_LO_129",
+        "G0_LO_130",
+        "G0_LO_131",
+        "G0_LO_132",
+        "G0_LO_133",
+        "G0_LO_134",
+        "G0_LO_135",
+        "G0_LO_136",
+        "G0_LO_137",
+        "G0_LO_138",
+        "G0_LO_139",
+        "G0_LO_140",
+        "G0_LO_141",
+        "G0_LO_142",
+        "G0_LO_143",
+        "G0_LO_144",
+        "G0_LO_145",
+        "G0_LO_146",
+        "G0_LO_147",
+        "G0_LO_148",
+        "G0_LO_149",
+        "G0_LO_150",
+        "G0_LO_151",
+        "G0_LO_152",
+        "G0_LO_153",
+        "G0_LO_154",
+        "G0_LO_155",
+        "G0_LO_156",
+        "G0_LO_157",
+        "G0_LO_158",
+        "G0_LO_159",
+        "G0_LO_160",
+        "G0_LO_161",
+        "G0_LO_202",
+        "G0_LO_203",
+        "G0_LO_204",
+        "G0_LO_205",
+        "G0_LO_206"
+      ]
+    }
+  }
+}

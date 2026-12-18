@@ -1,0 +1,2 @@
+# The research input snapshots are hashed byte-for-byte; never re-encode.
+* -text
