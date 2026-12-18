@@ -1,0 +1,16 @@
+extends: m8_step53_development.yaml
+project:
+  mode: m8_book_diversity_development
+m8_step54:
+  fitness_sharing:
+    group_by: [planned_section, learningResourceType]
+    multi_target_aggregation: mean_group_size
+    snapshot: generation_start_active_population
+  map_elites:
+    descriptors: [learningResourceType, interactivityLevel]
+    quality: f1_cap
+    tie_policy: keep_incumbent
+    parent_sampling: uniform_eligible_occupied_cells_without_replacement
+    admission: immediate_archive
+    survival: archive_incumbency_without_longevity
+    clock: retain_generation_maturity_and_participation
