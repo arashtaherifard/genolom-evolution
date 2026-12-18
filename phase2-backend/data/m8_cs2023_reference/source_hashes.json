@@ -1,0 +1,18 @@
+{
+  "cs2023_ontology.json": {
+    "original_sha256": "d0e6cf59a7364c618e0fb59f16299d7eff45e57296c6ad45822b333e7f9f1572",
+    "lf_sha256": "d0e6cf59a7364c618e0fb59f16299d7eff45e57296c6ad45822b333e7f9f1572"
+  },
+  "topics.csv": {
+    "original_sha256": "3bf198b3628f2a49bc81e4d72b47659aa74705eced77b5c189e90afbb163c3da",
+    "lf_sha256": "0fae32724afa3c4f3a4092a227557ed6f0e914bdfed9ac0eca82b3fcb50f8fa4"
+  },
+  "book_concept_to_cs2023_topic.csv": {
+    "original_sha256": "eadf94daa3f9853dbe44b87bf18c10aca0b88cada0288f524f6693a5a4b36401",
+    "lf_sha256": "37252f51014dcb28b29affbd0f622af50987ecbb28cbbd7e58bac9abfbd715e3"
+  },
+  "CROSSWALK_REPORT.md": {
+    "original_sha256": "59f1c2241b1a629da001c4d129c3b99b31985114a01cf7c4f382989286f4c16a",
+    "lf_sha256": "59f1c2241b1a629da001c4d129c3b99b31985114a01cf7c4f382989286f4c16a"
+  }
+}
