@@ -1,0 +1,22 @@
+# Supervisor-approved design, 2026-12-20. Freeze on actual machine after preflight.
+protocol: m8_genome_only_v4_2_supervisor
+base_engine_config: m8_step54_development.yaml
+uniform_engine_config: m8_step56_development.yaml
+folds: [0, 1, 2]
+seeds: [42, 101, 202, 303, 404]
+generations: 5
+attempts_per_generation: 100
+main_variants: [graph_off, graph_on, cap_off, cap_on, sharing_off, sharing_on, map_off, map_on]
+uniform_variants: [uniform_off, uniform_on]
+scope: chapter1_genome_only
+source_unit_policy: explicit_archived_row_lineage
+chapter_targets: [ch1_review, s1_0]
+heldout_mode: mask
+keyword_pool_policy: frozen_archived_extractor_union
+keyword_add_cap: 7
+effective_concept_cap: max(7, prediction_count)
+keyword_min: 1
+keyword_slot_probability: 0.05
+graph_dependency_label: definitional_dependency
+cs2023_status: lexical_exploratory_only
+map_subsamples: 100
